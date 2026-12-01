@@ -1,0 +1,89 @@
+{
+  "registered_utc": "2026-12-01T09:02:04.323008+00:00",
+  "study_design_sha256": "5fb149e60661ef4efd039f095054466b2bb6d039ae355a44dcdb0a2ed26e255c",
+  "frozen": {
+    "candidate": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad",
+    "model": "7a0f72e2eaeb41e52f37cf89013766d25f9504c13ce4ff9dcb1fdc54191bd4ca",
+    "parent": "266788f0468a7b9f870ac3f35d809d74bd60104b0b37f435b207f7810dde842f",
+    "parent_policies": {
+      "342": "24dc21b4f5b23a5e192d0879a374e9f82bbae3dc5faabff32b91d3c0c5433be5",
+      "343": "0258d6a581cc147cb54954a3622ae0548242003836b90007c7b68208d1c6aa80",
+      "344": "41f3840f8b078a0e85e63ddc01f4bbf5f75f064de00da6052d12ca1448ab53cf"
+    },
+    "candidate_policies": {
+      "342": "0240e34f15d186ca696e22d8302bdbd2175be374f79e8e293282a56662fb290a",
+      "343": "6d127619f6790da7ae52931ac2cd2602683851a6cb78b28bd121b00dc36f3977",
+      "344": "14d09bf4425a57494b50af8b27d9d981d8c8eeb1621d1989d900ad9383cfefb0"
+    }
+  },
+  "opponents": {
+    "fullhouse-then-pressure": {
+      "before_river": "public-fullhouse",
+      "river": "pressure",
+      "early_sha": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+      "river_sha": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f"
+    },
+    "solverlike-then-tight": {
+      "before_river": "solverlike",
+      "river": "tight-value",
+      "early_sha": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+      "river_sha": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f"
+    }
+  },
+  "ranges": {
+    "fullhouse-then-pressure": {
+      "342": [
+        2150000000,
+        2150250000
+      ],
+      "343": [
+        2150250000,
+        2150500000
+      ],
+      "344": [
+        2150500000,
+        2150750000
+      ]
+    },
+    "solverlike-then-tight": {
+      "342": [
+        2150750000,
+        2151000000
+      ],
+      "343": [
+        2151000000,
+        2151250000
+      ],
+      "344": [
+        2151250000,
+        2151500000
+      ]
+    }
+  },
+  "positions_per_seed_field": 128,
+  "seeds": [
+    342,
+    343,
+    344
+  ],
+  "native_engine_sha256": "d2cf5885b92545b4ceda28d4dded0ec6e38ee0fe2fd5613c444787fa4a86b547",
+  "native_source_sha256": "8882b358dbe1b0e0585ff5f6239b74011371b5b2176f18c4bb621882debc17b9",
+  "source_hashes": {
+    "evaluate_poker_river_value_step_coverage.py": "f198d0cff49cf4ef6cb38fd260f3fb5b691dc5328fe2a16348b1ebc830ac2a35",
+    "collect_poker_river_calls.py": "23a9d14bb3f9fd22dfe439db835dac8f458b9b5a35a720f0e6deb7c4ac275c0c",
+    "collect_poker_river_call_continuation.py": "91a89fd3cf0956d8958d59cad31b6cc1f7f8d178b43b3b501a2b8d3497503d1f",
+    "score_poker_river_continuation.py": "72c322e725c24eebae9a54c311884a13eae10daa5e58fd4cad9da3900b4b545c",
+    "score_poker_river_value_step.py": "1f02fa6625d9ce4031e7ef67e198a8b68507181d63d49c3369c009eed3bf0183",
+    "score_poker_river_call_learning.py": "33dc588746df5cf49d16f1cd27d35a800feefb51f1ab7a2b0f04147b027344d3",
+    "audit_poker_river_call_learning.py": "ad20ab0ce017a2cfe62b8b6bb79d0be9e43e88cec30b62f1d079d5528e77d751",
+    "poker_reference_opponents.py": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f",
+    "poker_solverlike_opponent.py": "3b6e09f11991266f60395162522fb0f451c667833ee023f9109a46095b9fa096",
+    "fullhouse_runtime.py": "6185db012943aaaf1957fe9ce8fa2b6549430fdf4cba206f18754a5abb1b492f"
+  },
+  "hero": "Selected parent all streets, rotate hero over original deals, stop at first eligible root.",
+  "measure": "Paired chip advantage using both native terminal actions; mean equally across fields and fixed seeds. Also estimate contribution per 100 original hands, including zero outside eligible decisions. Intervals condition on the six fixed cells.",
+  "diagnostic_only": true,
+  "changes_adoption_criteria": false,
+  "new_training": 0,
+  "original_all_pressure_observations_required_per_seed": 256
+}

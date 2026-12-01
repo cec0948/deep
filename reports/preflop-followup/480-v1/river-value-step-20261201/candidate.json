@@ -1,0 +1,132 @@
+{
+  "complete": true,
+  "frozen_utc": "2026-12-01T08:56:54.501757+00:00",
+  "design_sha256": "5fb149e60661ef4efd039f095054466b2bb6d039ae355a44dcdb0a2ed26e255c",
+  "parent_model_sha256": "d3d97fa79158dbc09d0a561505bc23970673db2204a68bdce1f3283a7ae1677d",
+  "model_sha256": "7a0f72e2eaeb41e52f37cf89013766d25f9504c13ce4ff9dcb1fdc54191bd4ca",
+  "policy_sha256": {
+    "342": "0240e34f15d186ca696e22d8302bdbd2175be374f79e8e293282a56662fb290a",
+    "343": "6d127619f6790da7ae52931ac2cd2602683851a6cb78b28bd121b00dc36f3977",
+    "344": "14d09bf4425a57494b50af8b27d9d981d8c8eeb1621d1989d900ad9383cfefb0"
+  },
+  "training_positions": 3840,
+  "training_strata": 15,
+  "bins": {
+    "call_moderate": {
+      "per_cell_counts": {
+        "river-call-continuation-20261127/train/tight-value/seed-342/positions.jsonl.gz": 40,
+        "river-call-continuation-20261127/train/tight-value/seed-343/positions.jsonl.gz": 33,
+        "river-call-continuation-20261127/train/tight-value/seed-344/positions.jsonl.gz": 39,
+        "river-call-continuation-20261127/train/pressure/seed-342/positions.jsonl.gz": 21,
+        "river-call-continuation-20261127/train/pressure/seed-343/positions.jsonl.gz": 28,
+        "river-call-continuation-20261127/train/pressure/seed-344/positions.jsonl.gz": 33,
+        "river-call-continuation-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 39,
+        "river-call-continuation-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 33,
+        "river-call-continuation-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 38,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-342/positions.jsonl.gz": 27,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-343/positions.jsonl.gz": 41,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-344/positions.jsonl.gz": 36,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 30,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 35,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 40
+      },
+      "full_step_gain_bb": {
+        "mean": 0.6467921133377842,
+        "standard_error": 0.42092711756573653,
+        "lower": -0.1782250370910594,
+        "upper": 1.4718092637666278,
+        "deals": 513,
+        "strata": 15
+      },
+      "fraction": 0.0
+    },
+    "call_strong": {
+      "per_cell_counts": {
+        "river-call-continuation-20261127/train/tight-value/seed-342/positions.jsonl.gz": 90,
+        "river-call-continuation-20261127/train/tight-value/seed-343/positions.jsonl.gz": 98,
+        "river-call-continuation-20261127/train/tight-value/seed-344/positions.jsonl.gz": 88,
+        "river-call-continuation-20261127/train/pressure/seed-342/positions.jsonl.gz": 58,
+        "river-call-continuation-20261127/train/pressure/seed-343/positions.jsonl.gz": 97,
+        "river-call-continuation-20261127/train/pressure/seed-344/positions.jsonl.gz": 68,
+        "river-call-continuation-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 70,
+        "river-call-continuation-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 110,
+        "river-call-continuation-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 78,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-342/positions.jsonl.gz": 83,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-343/positions.jsonl.gz": 97,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-344/positions.jsonl.gz": 69,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 88,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 95,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 79
+      },
+      "full_step_gain_bb": {
+        "mean": 0.6755818212841123,
+        "standard_error": 0.15929409026927127,
+        "lower": 0.36336540435634057,
+        "upper": 0.987798238211884,
+        "deals": 1268,
+        "strata": 15
+      },
+      "fraction": 0.07267308087126811
+    },
+    "fold_moderate": {
+      "per_cell_counts": {
+        "river-call-continuation-20261127/train/tight-value/seed-342/positions.jsonl.gz": 48,
+        "river-call-continuation-20261127/train/tight-value/seed-343/positions.jsonl.gz": 42,
+        "river-call-continuation-20261127/train/tight-value/seed-344/positions.jsonl.gz": 42,
+        "river-call-continuation-20261127/train/pressure/seed-342/positions.jsonl.gz": 48,
+        "river-call-continuation-20261127/train/pressure/seed-343/positions.jsonl.gz": 39,
+        "river-call-continuation-20261127/train/pressure/seed-344/positions.jsonl.gz": 47,
+        "river-call-continuation-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 55,
+        "river-call-continuation-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 38,
+        "river-call-continuation-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 45,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-342/positions.jsonl.gz": 42,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-343/positions.jsonl.gz": 35,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-344/positions.jsonl.gz": 47,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 41,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 36,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 44
+      },
+      "full_step_gain_bb": {
+        "mean": 1.34660222948538,
+        "standard_error": 0.443656738046491,
+        "lower": 0.4770350229142578,
+        "upper": 2.2161694360565023,
+        "deals": 649,
+        "strata": 15
+      },
+      "fraction": 0.09540700458285156
+    },
+    "fold_strong": {
+      "per_cell_counts": {
+        "river-call-continuation-20261127/train/tight-value/seed-342/positions.jsonl.gz": 53,
+        "river-call-continuation-20261127/train/tight-value/seed-343/positions.jsonl.gz": 37,
+        "river-call-continuation-20261127/train/tight-value/seed-344/positions.jsonl.gz": 48,
+        "river-call-continuation-20261127/train/pressure/seed-342/positions.jsonl.gz": 92,
+        "river-call-continuation-20261127/train/pressure/seed-343/positions.jsonl.gz": 50,
+        "river-call-continuation-20261127/train/pressure/seed-344/positions.jsonl.gz": 70,
+        "river-call-continuation-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 58,
+        "river-call-continuation-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 46,
+        "river-call-continuation-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 62,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-342/positions.jsonl.gz": 60,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-343/positions.jsonl.gz": 46,
+        "river-call-recalibration-20261127/train/mixed-price-pressure/seed-344/positions.jsonl.gz": 48,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": 59,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": 43,
+        "river-call-recalibration-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": 56
+      },
+      "full_step_gain_bb": {
+        "mean": 1.7837421116452896,
+        "standard_error": 0.24262152250567395,
+        "lower": 1.3082039275341688,
+        "upper": 2.2592802957564104,
+        "deals": 828,
+        "strata": 15
+      },
+      "fraction": 0.2616407855068338
+    }
+  },
+  "sources": {
+    "fit_poker_river_value_step.py": "83797f71518ff61158f15ddd882f519b8a378bd55cc63a45e3837d22c66c7443",
+    "poker_river_value_step.py": "97a148f5fb339d4c8b164032ab21aa54286d745d7a943e6ba220f902f0ca6f64"
+  }
+}

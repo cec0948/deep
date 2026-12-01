@@ -1,0 +1,411 @@
+{
+  "completed_utc": "2026-12-01T09:03:12.145344+00:00",
+  "complete": true,
+  "diagnostic_only": true,
+  "adoption_decision": null,
+  "original_all_pressure_gate_substituted": false,
+  "design_sha256": "ca003655a68cb8f576cfe4c792bca683b0c3065d792141476cc76ccd9e421412",
+  "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad",
+  "model_sha256": "7a0f72e2eaeb41e52f37cf89013766d25f9504c13ce4ff9dcb1fdc54191bd4ca",
+  "measured": {
+    "mean": 0.16110483304546733,
+    "standard_error": 0.023434087922507996,
+    "lower": 0.11517402071735165,
+    "upper": 0.207035645373583,
+    "deals": 768,
+    "strata": 6,
+    "observed_contribution_bb_per_100": 0.31374688181351745,
+    "by_opponent": {
+      "fullhouse-then-pressure": {
+        "mean": 0.18356188387128192,
+        "standard_error": 0.03813370871561656,
+        "lower": 0.10881981478867346,
+        "upper": 0.25830395295389036,
+        "deals": 384,
+        "strata": 3,
+        "observed_contribution_bb_per_100": 0.5027018819237118
+      },
+      "solverlike-then-tight": {
+        "mean": 0.13864778221965277,
+        "standard_error": 0.027247865359177215,
+        "lower": 0.08524196611566542,
+        "upper": 0.1920535983236401,
+        "deals": 384,
+        "strata": 3,
+        "observed_contribution_bb_per_100": 0.12479188170332318
+      }
+    },
+    "by_seed": {
+      "342": {
+        "mean": 0.19414851547106332,
+        "standard_error": 0.03105158260983893,
+        "lower": 0.13328741355577903,
+        "upper": 0.25500961738634764,
+        "deals": 256,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.193937660633625
+      },
+      "343": {
+        "mean": 0.09977844184533285,
+        "standard_error": 0.04499549887384567,
+        "lower": 0.011587264052595345,
+        "upper": 0.18796961963807035,
+        "deals": 256,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.3073851047095745
+      },
+      "344": {
+        "mean": 0.1893875418200058,
+        "standard_error": 0.04419968992376097,
+        "lower": 0.10275614956943431,
+        "upper": 0.2760189340705773,
+        "deals": 256,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.4399178800973529
+      }
+    }
+  },
+  "original_hands": 73937,
+  "cells": {
+    "fullhouse-then-pressure": {
+      "342": {
+        "mean": 0.2715079567078091,
+        "standard_error": 0.05130054493509931,
+        "lower": 0.17095888863501446,
+        "upper": 0.3720570247806037,
+        "deals": 128,
+        "strata": 1,
+        "attempted_deals": 10108,
+        "observed_contribution_bb_per_100": 0.3438169614028449,
+        "increased_calls": 18,
+        "decreased_calls": 45,
+        "call_increase_contribution_bb": 0.03800311130022493,
+        "call_decrease_contribution_bb": 0.23350484540758415,
+        "observed_river_bet_chips": {
+          "minimum": 150,
+          "median": 1800.0,
+          "maximum": 6675
+        },
+        "pot_odds_exposure": {
+          "up_to_0.20": {
+            "decisions": 5,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          },
+          "over_0.20_through_0.35": {
+            "decisions": 123,
+            "increased_calls": 18,
+            "decreased_calls": 45
+          },
+          "over_0.35": {
+            "decisions": 0,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          }
+        },
+        "both_terminal_settlements_verified": 256,
+        "seed": 342,
+        "field": "fullhouse-then-pressure",
+        "protected_unchanged": 1,
+        "bucket_counts": {
+          "fold_strong": 34,
+          "call_strong": 39,
+          "fold_moderate": 26,
+          "below_edge": 16,
+          "call_moderate": 12,
+          "protected": 1
+        },
+        "sampled_raises_unchanged": 50,
+        "raise_distributions_verified": 128,
+        "first_card": 2150000000,
+        "last_card": 2150010107,
+        "deal_denominators_spot_checked": 32,
+        "ledger_sha256": "d4790687a41e32fc34fcffab0bcec6f3088c30f9baaae18f613ae9ca5e0650a5",
+        "design_sha256": "ca003655a68cb8f576cfe4c792bca683b0c3065d792141476cc76ccd9e421412",
+        "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad"
+      },
+      "343": {
+        "mean": 0.07536421921395133,
+        "standard_error": 0.07515431283094831,
+        "lower": -0.07193823393470737,
+        "upper": 0.22266667236261,
+        "deals": 128,
+        "strata": 1,
+        "attempted_deals": 2253,
+        "observed_contribution_bb_per_100": 0.42816777893412206,
+        "increased_calls": 10,
+        "decreased_calls": 26,
+        "call_increase_contribution_bb": 0.03536742578757284,
+        "call_decrease_contribution_bb": 0.03999679342637849,
+        "observed_river_bet_chips": {
+          "minimum": 200,
+          "median": 1100.0,
+          "maximum": 6950
+        },
+        "pot_odds_exposure": {
+          "up_to_0.20": {
+            "decisions": 1,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          },
+          "over_0.20_through_0.35": {
+            "decisions": 127,
+            "increased_calls": 10,
+            "decreased_calls": 26
+          },
+          "over_0.35": {
+            "decisions": 0,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          }
+        },
+        "both_terminal_settlements_verified": 256,
+        "seed": 343,
+        "field": "fullhouse-then-pressure",
+        "protected_unchanged": 0,
+        "bucket_counts": {
+          "call_strong": 43,
+          "fold_moderate": 21,
+          "fold_strong": 32,
+          "call_moderate": 14,
+          "below_edge": 18
+        },
+        "sampled_raises_unchanged": 18,
+        "raise_distributions_verified": 128,
+        "first_card": 2150250000,
+        "last_card": 2150252252,
+        "deal_denominators_spot_checked": 32,
+        "ledger_sha256": "94e7dd1fdd3deff0c48c7c94f3cdb35c654340334d36f80a3124639c4a5c5e8f",
+        "design_sha256": "ca003655a68cb8f576cfe4c792bca683b0c3065d792141476cc76ccd9e421412",
+        "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad"
+      },
+      "344": {
+        "mean": 0.20381347569208533,
+        "standard_error": 0.06933758732417238,
+        "lower": 0.06791180453670748,
+        "upper": 0.3397151468474632,
+        "deals": 128,
+        "strata": 1,
+        "attempted_deals": 3544,
+        "observed_contribution_bb_per_100": 0.7361209054341682,
+        "increased_calls": 2,
+        "decreased_calls": 22,
+        "call_increase_contribution_bb": 0.0017565026870741043,
+        "call_decrease_contribution_bb": 0.20205697300501124,
+        "observed_river_bet_chips": {
+          "minimum": 250,
+          "median": 2100.0,
+          "maximum": 7000
+        },
+        "pot_odds_exposure": {
+          "up_to_0.20": {
+            "decisions": 5,
+            "increased_calls": 0,
+            "decreased_calls": 2
+          },
+          "over_0.20_through_0.35": {
+            "decisions": 123,
+            "increased_calls": 2,
+            "decreased_calls": 20
+          },
+          "over_0.35": {
+            "decisions": 0,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          }
+        },
+        "both_terminal_settlements_verified": 256,
+        "seed": 344,
+        "field": "fullhouse-then-pressure",
+        "protected_unchanged": 2,
+        "bucket_counts": {
+          "call_moderate": 20,
+          "fold_strong": 37,
+          "call_strong": 25,
+          "below_edge": 19,
+          "protected": 2,
+          "fold_moderate": 25
+        },
+        "sampled_raises_unchanged": 21,
+        "raise_distributions_verified": 128,
+        "first_card": 2150500000,
+        "last_card": 2150503543,
+        "deal_denominators_spot_checked": 32,
+        "ledger_sha256": "b469553f832de05974940565a059eb3a8cad084dd88a846af0dbfe95159710f2",
+        "design_sha256": "ca003655a68cb8f576cfe4c792bca683b0c3065d792141476cc76ccd9e421412",
+        "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad"
+      }
+    },
+    "solverlike-then-tight": {
+      "342": {
+        "mean": 0.11678907423431759,
+        "standard_error": 0.03500081741423282,
+        "lower": 0.04818747210242126,
+        "upper": 0.18539067636621392,
+        "deals": 128,
+        "strata": 1,
+        "attempted_deals": 33930,
+        "observed_contribution_bb_per_100": 0.0440583598644051,
+        "increased_calls": 13,
+        "decreased_calls": 30,
+        "call_increase_contribution_bb": -0.010602892984355652,
+        "call_decrease_contribution_bb": 0.12739196721867324,
+        "observed_river_bet_chips": {
+          "minimum": 165,
+          "median": 1310.0,
+          "maximum": 5697
+        },
+        "pot_odds_exposure": {
+          "up_to_0.20": {
+            "decisions": 10,
+            "increased_calls": 0,
+            "decreased_calls": 1
+          },
+          "over_0.20_through_0.35": {
+            "decisions": 118,
+            "increased_calls": 13,
+            "decreased_calls": 29
+          },
+          "over_0.35": {
+            "decisions": 0,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          }
+        },
+        "both_terminal_settlements_verified": 256,
+        "seed": 342,
+        "field": "solverlike-then-tight",
+        "protected_unchanged": 1,
+        "bucket_counts": {
+          "call_strong": 43,
+          "fold_strong": 31,
+          "below_edge": 17,
+          "fold_moderate": 17,
+          "call_moderate": 19,
+          "protected": 1
+        },
+        "sampled_raises_unchanged": 49,
+        "raise_distributions_verified": 128,
+        "first_card": 2150750000,
+        "last_card": 2150783929,
+        "deal_denominators_spot_checked": 32,
+        "ledger_sha256": "e9ec2106a453924e6a705b446aff2df2bc8d322b918dec4619df1c63f7e64c76",
+        "design_sha256": "ca003655a68cb8f576cfe4c792bca683b0c3065d792141476cc76ccd9e421412",
+        "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad"
+      },
+      "343": {
+        "mean": 0.12419266447671438,
+        "standard_error": 0.04949958523596886,
+        "lower": 0.027173477414215413,
+        "upper": 0.22121185153921336,
+        "deals": 128,
+        "strata": 1,
+        "attempted_deals": 8519,
+        "observed_contribution_bb_per_100": 0.1866024304850269,
+        "increased_calls": 4,
+        "decreased_calls": 26,
+        "call_increase_contribution_bb": -0.0033653279279074284,
+        "call_decrease_contribution_bb": 0.12755799240462182,
+        "observed_river_bet_chips": {
+          "minimum": 132,
+          "median": 1122.0,
+          "maximum": 5676
+        },
+        "pot_odds_exposure": {
+          "up_to_0.20": {
+            "decisions": 2,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          },
+          "over_0.20_through_0.35": {
+            "decisions": 126,
+            "increased_calls": 4,
+            "decreased_calls": 26
+          },
+          "over_0.35": {
+            "decisions": 0,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          }
+        },
+        "both_terminal_settlements_verified": 256,
+        "seed": 343,
+        "field": "solverlike-then-tight",
+        "protected_unchanged": 2,
+        "bucket_counts": {
+          "call_moderate": 16,
+          "fold_strong": 24,
+          "call_strong": 44,
+          "fold_moderate": 23,
+          "below_edge": 19,
+          "protected": 2
+        },
+        "sampled_raises_unchanged": 27,
+        "raise_distributions_verified": 128,
+        "first_card": 2151000000,
+        "last_card": 2151008518,
+        "deal_denominators_spot_checked": 32,
+        "ledger_sha256": "8dc3dccea34a92167c9b3e473ec1bdc731ceee6652757fa74c5d9af4c96af984",
+        "design_sha256": "ca003655a68cb8f576cfe4c792bca683b0c3065d792141476cc76ccd9e421412",
+        "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad"
+      },
+      "344": {
+        "mean": 0.17496160794792628,
+        "standard_error": 0.054833833912003985,
+        "lower": 0.06748729348039847,
+        "upper": 0.2824359224154541,
+        "deals": 128,
+        "strata": 1,
+        "attempted_deals": 15583,
+        "observed_contribution_bb_per_100": 0.14371485476053755,
+        "increased_calls": 4,
+        "decreased_calls": 21,
+        "call_increase_contribution_bb": 0.007248767225429905,
+        "call_decrease_contribution_bb": 0.16771284072249637,
+        "observed_river_bet_chips": {
+          "minimum": 33,
+          "median": 1642.0,
+          "maximum": 5795
+        },
+        "pot_odds_exposure": {
+          "up_to_0.20": {
+            "decisions": 10,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          },
+          "over_0.20_through_0.35": {
+            "decisions": 118,
+            "increased_calls": 4,
+            "decreased_calls": 21
+          },
+          "over_0.35": {
+            "decisions": 0,
+            "increased_calls": 0,
+            "decreased_calls": 0
+          }
+        },
+        "both_terminal_settlements_verified": 256,
+        "seed": 344,
+        "field": "solverlike-then-tight",
+        "protected_unchanged": 3,
+        "bucket_counts": {
+          "call_strong": 38,
+          "fold_strong": 31,
+          "fold_moderate": 23,
+          "call_moderate": 14,
+          "below_edge": 19,
+          "protected": 3
+        },
+        "sampled_raises_unchanged": 32,
+        "raise_distributions_verified": 128,
+        "first_card": 2151250000,
+        "last_card": 2151265582,
+        "deal_denominators_spot_checked": 32,
+        "ledger_sha256": "d8a61749e86b7842bdbe6c1d850bb4e06cabfc991ad66a4aadacc51c0f8cd2a7",
+        "design_sha256": "ca003655a68cb8f576cfe4c792bca683b0c3065d792141476cc76ccd9e421412",
+        "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad"
+      }
+    }
+  },
+  "new_training": 0
+}

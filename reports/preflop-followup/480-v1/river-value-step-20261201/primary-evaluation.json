@@ -1,0 +1,381 @@
+{
+  "primary_panel_complete": true,
+  "completed_utc": "2026-12-01T09:00:02.902779+00:00",
+  "design_sha256": "5fb149e60661ef4efd039f095054466b2bb6d039ae355a44dcdb0a2ed26e255c",
+  "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad",
+  "model_sha256": "7a0f72e2eaeb41e52f37cf89013766d25f9504c13ce4ff9dcb1fdc54191bd4ca",
+  "scorer_sha256": "1f02fa6625d9ce4031e7ef67e198a8b68507181d63d49c3369c009eed3bf0183",
+  "primary_fields": [
+    "public-fullhouse",
+    "solverlike"
+  ],
+  "stress_field": "pressure",
+  "full_panel_evaluated": false,
+  "adoption_decision_made": false,
+  "paired_gain": {
+    "mean": 0.12518656837644018,
+    "standard_error": 0.0156311277303229,
+    "lower": 0.0945495580250073,
+    "upper": 0.15582357872787306,
+    "deals": 1536,
+    "strata": 6,
+    "observed_contribution_bb_per_100": 0.29359974163306707,
+    "by_opponent": {
+      "public-fullhouse": {
+        "mean": 0.11481022422044708,
+        "standard_error": 0.024544528968237597,
+        "lower": 0.06670294744270139,
+        "upper": 0.16291750099819277,
+        "deals": 768,
+        "strata": 3,
+        "observed_contribution_bb_per_100": 0.2797620815493644
+      },
+      "solverlike": {
+        "mean": 0.13556291253243327,
+        "standard_error": 0.019362198072895125,
+        "lower": 0.09761300430955883,
+        "upper": 0.17351282075530772,
+        "deals": 768,
+        "strata": 3,
+        "observed_contribution_bb_per_100": 0.3074374017167698
+      }
+    },
+    "by_seed": {
+      "342": {
+        "mean": 0.16081719541548922,
+        "standard_error": 0.03175208664626049,
+        "lower": 0.09858310558881866,
+        "upper": 0.22305128524215978,
+        "deals": 512,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.20888008880250836
+      },
+      "343": {
+        "mean": 0.06509040735123947,
+        "standard_error": 0.019124144966284992,
+        "lower": 0.027607083217320888,
+        "upper": 0.10257373148515805,
+        "deals": 512,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.31046286686921404
+      },
+      "344": {
+        "mean": 0.14965210236259185,
+        "standard_error": 0.028723883094245967,
+        "lower": 0.09335329149786975,
+        "upper": 0.20595091322731396,
+        "deals": 512,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.36145626922747887
+      }
+    }
+  },
+  "diagnostic_primary_learned_minus_uniform_quarter": {
+    "mean": -0.05891650472763318,
+    "standard_error": 0.02404233558726435,
+    "lower": -0.1060394824786713,
+    "upper": -0.011793526976595053,
+    "deals": 1536,
+    "strata": 6
+  },
+  "unique_holdout_deals": 1536,
+  "attempted_deals": 72526,
+  "changed_decisions": 421,
+  "proofs": {
+    "public-fullhouse/342": {
+      "mean": 0.18042372736930543,
+      "standard_error": 0.05758628733097107,
+      "lower": 0.06755460420060214,
+      "upper": 0.2932928505380087,
+      "deals": 256,
+      "strata": 1,
+      "attempted_deals": 17473,
+      "observed_contribution_bb_per_100": 0.2643419802354615,
+      "increased_calls": 42,
+      "decreased_calls": 62,
+      "call_increase_contribution_bb": 0.01129717140818794,
+      "call_decrease_contribution_bb": 0.1691265559611175,
+      "observed_river_bet_chips": {
+        "minimum": 125,
+        "median": 1050.0,
+        "maximum": 8775
+      },
+      "pot_odds_exposure": {
+        "up_to_0.20": {
+          "decisions": 8,
+          "increased_calls": 0,
+          "decreased_calls": 2
+        },
+        "over_0.20_through_0.35": {
+          "decisions": 237,
+          "increased_calls": 42,
+          "decreased_calls": 55
+        },
+        "over_0.35": {
+          "decisions": 11,
+          "increased_calls": 0,
+          "decreased_calls": 5
+        }
+      },
+      "both_terminal_settlements_verified": 512,
+      "changed_decisions": 104,
+      "bucket_counts": {
+        "call_moderate": 33,
+        "fold_moderate": 53,
+        "protected": 2,
+        "call_strong": 84,
+        "fold_strong": 48,
+        "below_edge": 36
+      },
+      "original_scan_spot_checks": 32,
+      "ledger_sha256": "01e22f09f7ac720097d5a7f94e2213d8ac96b876e9ccd88c870382704054e439",
+      "receipt_sha256": "2f8386d9f608c935948a796ef3c3223bde25d3f59fd4f8c1db16943c1b7a88b9"
+    },
+    "public-fullhouse/343": {
+      "mean": 0.03831968189476352,
+      "standard_error": 0.03236408196589414,
+      "lower": -0.02511391875838899,
+      "upper": 0.10175328254791603,
+      "deals": 256,
+      "strata": 1,
+      "attempted_deals": 4492,
+      "observed_contribution_bb_per_100": 0.21838465193810022,
+      "increased_calls": 19,
+      "decreased_calls": 50,
+      "call_increase_contribution_bb": -0.0011580353368783505,
+      "call_decrease_contribution_bb": 0.03947771723164187,
+      "observed_river_bet_chips": {
+        "minimum": 100,
+        "median": 800.0,
+        "maximum": 8800
+      },
+      "pot_odds_exposure": {
+        "up_to_0.20": {
+          "decisions": 4,
+          "increased_calls": 0,
+          "decreased_calls": 0
+        },
+        "over_0.20_through_0.35": {
+          "decisions": 248,
+          "increased_calls": 19,
+          "decreased_calls": 49
+        },
+        "over_0.35": {
+          "decisions": 4,
+          "increased_calls": 0,
+          "decreased_calls": 1
+        }
+      },
+      "both_terminal_settlements_verified": 512,
+      "changed_decisions": 69,
+      "bucket_counts": {
+        "call_strong": 100,
+        "fold_moderate": 51,
+        "call_moderate": 33,
+        "fold_strong": 36,
+        "below_edge": 36
+      },
+      "original_scan_spot_checks": 32,
+      "ledger_sha256": "7fe7a971ee35b2907ba4b19463f528ce63bfe971bc47a58c4c3de90ed2a4cb3d",
+      "receipt_sha256": "3209bb0263e5076300986cafb5c41a38176f6ffd615d198dbb2d66be1ca2203d"
+    },
+    "public-fullhouse/344": {
+      "mean": 0.1256872633972723,
+      "standard_error": 0.032531382239210475,
+      "lower": 0.06192575420841977,
+      "upper": 0.1894487725861248,
+      "deals": 256,
+      "strata": 1,
+      "attempted_deals": 9024,
+      "observed_contribution_bb_per_100": 0.35655961247453133,
+      "increased_calls": 13,
+      "decreased_calls": 41,
+      "call_increase_contribution_bb": 0.00550903115491425,
+      "call_decrease_contribution_bb": 0.12017823224235803,
+      "observed_river_bet_chips": {
+        "minimum": 125,
+        "median": 1200.0,
+        "maximum": 8875
+      },
+      "pot_odds_exposure": {
+        "up_to_0.20": {
+          "decisions": 9,
+          "increased_calls": 0,
+          "decreased_calls": 0
+        },
+        "over_0.20_through_0.35": {
+          "decisions": 239,
+          "increased_calls": 13,
+          "decreased_calls": 41
+        },
+        "over_0.35": {
+          "decisions": 8,
+          "increased_calls": 0,
+          "decreased_calls": 0
+        }
+      },
+      "both_terminal_settlements_verified": 512,
+      "changed_decisions": 54,
+      "bucket_counts": {
+        "fold_strong": 59,
+        "call_moderate": 34,
+        "fold_moderate": 57,
+        "below_edge": 38,
+        "call_strong": 68
+      },
+      "original_scan_spot_checks": 32,
+      "ledger_sha256": "ae1794443e69d524865fd33cede2926651acfcfd86f0257761ea75f642761b58",
+      "receipt_sha256": "5de2218f5ad58dc11ace0c881e07c45e82a9df24c7a1eca590f3c50e40b81e4a"
+    },
+    "solverlike/342": {
+      "mean": 0.14121066346167302,
+      "standard_error": 0.026769376851196503,
+      "lower": 0.08874268483332787,
+      "upper": 0.19367864209001817,
+      "deals": 256,
+      "strata": 1,
+      "attempted_deals": 23563,
+      "observed_contribution_bb_per_100": 0.1534181973695552,
+      "increased_calls": 46,
+      "decreased_calls": 46,
+      "call_increase_contribution_bb": 0.023489665636875295,
+      "call_decrease_contribution_bb": 0.11772099782479772,
+      "observed_river_bet_chips": {
+        "minimum": 100,
+        "median": 1497.0,
+        "maximum": 6761
+      },
+      "pot_odds_exposure": {
+        "up_to_0.20": {
+          "decisions": 108,
+          "increased_calls": 20,
+          "decreased_calls": 15
+        },
+        "over_0.20_through_0.35": {
+          "decisions": 148,
+          "increased_calls": 26,
+          "decreased_calls": 31
+        },
+        "over_0.35": {
+          "decisions": 0,
+          "increased_calls": 0,
+          "decreased_calls": 0
+        }
+      },
+      "both_terminal_settlements_verified": 512,
+      "changed_decisions": 92,
+      "bucket_counts": {
+        "below_edge": 40,
+        "fold_strong": 39,
+        "call_strong": 117,
+        "call_moderate": 32,
+        "fold_moderate": 26,
+        "protected": 2
+      },
+      "original_scan_spot_checks": 32,
+      "ledger_sha256": "6545e170987b66c7ee4ffdd86aef74f66afd96057621dd17a07ae5bdf1e6030a",
+      "receipt_sha256": "b1337ddd6cc0f11bb7fef3b20bfb6f605d61f0f69c02c44b8c62e7ba05f2defe"
+    },
+    "solverlike/343": {
+      "mean": 0.09186113280771543,
+      "standard_error": 0.020383765139709107,
+      "lower": 0.051908953133885584,
+      "upper": 0.1318133124815453,
+      "deals": 256,
+      "strata": 1,
+      "attempted_deals": 5842,
+      "observed_contribution_bb_per_100": 0.4025410818003278,
+      "increased_calls": 13,
+      "decreased_calls": 42,
+      "call_increase_contribution_bb": -0.0037905782183973867,
+      "call_decrease_contribution_bb": 0.09565171102611282,
+      "observed_river_bet_chips": {
+        "minimum": 100,
+        "median": 1197.0,
+        "maximum": 6474
+      },
+      "pot_odds_exposure": {
+        "up_to_0.20": {
+          "decisions": 91,
+          "increased_calls": 5,
+          "decreased_calls": 7
+        },
+        "over_0.20_through_0.35": {
+          "decisions": 165,
+          "increased_calls": 8,
+          "decreased_calls": 35
+        },
+        "over_0.35": {
+          "decisions": 0,
+          "increased_calls": 0,
+          "decreased_calls": 0
+        }
+      },
+      "both_terminal_settlements_verified": 512,
+      "changed_decisions": 55,
+      "bucket_counts": {
+        "call_moderate": 42,
+        "call_strong": 111,
+        "below_edge": 42,
+        "fold_moderate": 37,
+        "fold_strong": 23,
+        "protected": 1
+      },
+      "original_scan_spot_checks": 32,
+      "ledger_sha256": "ee08e6c5828705ab3371f236d9dda1978892da2663896a98db0218698eb61bc0",
+      "receipt_sha256": "f6aeab469d371f45cc8af907d13348f003f187389abcf8be2a128060df57a4a5"
+    },
+    "solverlike/344": {
+      "mean": 0.17361694132791142,
+      "standard_error": 0.04734928731938864,
+      "lower": 0.0808123381819097,
+      "upper": 0.26642154447391314,
+      "deals": 256,
+      "strata": 1,
+      "attempted_deals": 12132,
+      "observed_contribution_bb_per_100": 0.36635292598042635,
+      "increased_calls": 14,
+      "decreased_calls": 33,
+      "call_increase_contribution_bb": 0.009953460410917514,
+      "call_decrease_contribution_bb": 0.1636634809169939,
+      "observed_river_bet_chips": {
+        "minimum": 100,
+        "median": 1476.5,
+        "maximum": 6521
+      },
+      "pot_odds_exposure": {
+        "up_to_0.20": {
+          "decisions": 107,
+          "increased_calls": 7,
+          "decreased_calls": 4
+        },
+        "over_0.20_through_0.35": {
+          "decisions": 149,
+          "increased_calls": 7,
+          "decreased_calls": 29
+        },
+        "over_0.35": {
+          "decisions": 0,
+          "increased_calls": 0,
+          "decreased_calls": 0
+        }
+      },
+      "both_terminal_settlements_verified": 512,
+      "changed_decisions": 47,
+      "bucket_counts": {
+        "fold_moderate": 38,
+        "fold_strong": 39,
+        "call_strong": 104,
+        "call_moderate": 40,
+        "below_edge": 33,
+        "protected": 2
+      },
+      "original_scan_spot_checks": 32,
+      "ledger_sha256": "f3aaf0a332c30d4db4e568e6957e27b6c975d7025b7878a5b6513af70d161a1e",
+      "receipt_sha256": "53346360b51de448a93474faa50fda25e150b971c0e078e696b8c3995f6a5e71"
+    }
+  },
+  "units": "Incremental BB per first eligible river call/fold decision, equal fixed field and seed weights.",
+  "dealt_units": "Estimated contribution of the changed decisions per 100 originally dealt hands.",
+  "whole_game_win_rate_measured": false
+}

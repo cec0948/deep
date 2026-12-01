@@ -1,0 +1,190 @@
+{
+  "study": "river-value-step-20261201",
+  "registered_utc": "2026-12-01T08:56:13.858020+00:00",
+  "seeds": [
+    342,
+    343,
+    344
+  ],
+  "training_ledgers": {
+    "river-call-continuation-20261127/train/pressure/seed-342/positions.jsonl.gz": {
+      "ledger_sha256": "4a8bee9cdc666489d2aca9846f8c4d52e8b34fd2f53cdf5040e0765500e4a3f5",
+      "receipt_sha256": "e47bb4e274f66d85df68c3aa91e60f98113cefb7ec65c88a7be809ae0fa98b0b",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/pressure/seed-343/positions.jsonl.gz": {
+      "ledger_sha256": "e7f998731dacdde3e84b202ef3cc43d123426cd3988838509ceadeb7360047fe",
+      "receipt_sha256": "0b32ef94d79083915a556fb6d3089596db2c5d9a042cdec23a946cc59b371f30",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/pressure/seed-344/positions.jsonl.gz": {
+      "ledger_sha256": "092d68fd97de3bf0b6be211e4d14aacc9b0ab2bfa8998b551137dc7484191089",
+      "receipt_sha256": "e36f44476c5b39a9ba14db9e681419f02eaec59082b3ec68ba1f84a1f5f30af9",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": {
+      "ledger_sha256": "6e882cc4ca2507cfe4d81794af1990b52e2a98ba2e31ffb7872be425d264f8b3",
+      "receipt_sha256": "076fd70b897f57c2cfceaa9f0fa2548d14a162331e6256b0fa42fe4c1a9569d3",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": {
+      "ledger_sha256": "bad6a36a910d0f0ec6213ade733b60a64ab93bfe3d906b331548229b7be8f5bb",
+      "receipt_sha256": "e19134c411ced1a2c8267862770a151b07febb9c91765e72facb975d6c45c9d4",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": {
+      "ledger_sha256": "95f1d96dd003c932121819835cad631387e6eed0c1052a38ae633fc749d0ecf6",
+      "receipt_sha256": "318ef22fa7e4f8ff656aef2b4b55a78a45df84dd37cf01b73317c16967748075",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/tight-value/seed-342/positions.jsonl.gz": {
+      "ledger_sha256": "4d888269fc878bae973c2cec1c6a0e9cb177b10e9a9b03b1e61bb8a10a73d8fc",
+      "receipt_sha256": "28e1f22b2f3fb8480dd7319a54a3b3193ceaa7f8f0b800f192814cd06bd1a103",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/tight-value/seed-343/positions.jsonl.gz": {
+      "ledger_sha256": "c4561abd8f27b87fa6141a8d607b7270f25330c562fa36c785de70a3ee8d6d51",
+      "receipt_sha256": "0bd837d0f27dd05483321f6635a7785d1381621a426ec1c13f810f54250746b2",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-continuation-20261127/train/tight-value/seed-344/positions.jsonl.gz": {
+      "ledger_sha256": "01a5513b05eae3c7884638afdf83d4227cbd38ee9721aecdbd253289a91ab625",
+      "receipt_sha256": "bfebbe62184010e37f2e5c8fe54bb9ff3c9a821a57069eefc68856ce25db74cf",
+      "design_sha256": "f5a05053ba0f296de162a6b777cca753527210b49fc92b2c6c28c2f761c84969"
+    },
+    "river-call-recalibration-20261127/train/mixed-price-pressure/seed-342/positions.jsonl.gz": {
+      "ledger_sha256": "da4416fc55884da723d835c30dbecd11a7e7ea7691fc7d2c733d0514bba3fc01",
+      "receipt_sha256": "abd85c1348c3e88c55dfdc6d28c0aa3e7a2609e256a7bba33c5f49f5e4fddff3",
+      "design_sha256": "ea9b63fb58fb5b3aae41b567a5860813b3761626d5ce94a264cc79d9840792bf"
+    },
+    "river-call-recalibration-20261127/train/mixed-price-pressure/seed-343/positions.jsonl.gz": {
+      "ledger_sha256": "28c5ae618e8b2750d8e2f7b141423af42d8cb40256e66eb67bd729c6e45a80c6",
+      "receipt_sha256": "5008857cad07eb596a997b7acdf50b1bc631d8926a6532fdc505e0db984bdacc",
+      "design_sha256": "ea9b63fb58fb5b3aae41b567a5860813b3761626d5ce94a264cc79d9840792bf"
+    },
+    "river-call-recalibration-20261127/train/mixed-price-pressure/seed-344/positions.jsonl.gz": {
+      "ledger_sha256": "be019a80a6b978af648a9dc2eb3b19169e2d87e7319c36dbeaa793321b01ac24",
+      "receipt_sha256": "a1da46650da4bd344c484d3e77ad3552ecbb7a7f796a8d4578118ab7d266f2aa",
+      "design_sha256": "ea9b63fb58fb5b3aae41b567a5860813b3761626d5ce94a264cc79d9840792bf"
+    },
+    "river-call-recalibration-20261127/train/snapshot-420/seed-342/positions.jsonl.gz": {
+      "ledger_sha256": "597a838c14315dc68beb886cf591216b9171e1b474f10c0d70a028200f0a6ae7",
+      "receipt_sha256": "ef84d57ef7375f8cfad31a2e9d27ab7894f4878acf6c50dbebe4d2aeaa955937",
+      "design_sha256": "ea9b63fb58fb5b3aae41b567a5860813b3761626d5ce94a264cc79d9840792bf"
+    },
+    "river-call-recalibration-20261127/train/snapshot-420/seed-343/positions.jsonl.gz": {
+      "ledger_sha256": "cade77bc1974cddc8ecc015926e9a567bca10340bd252b26f01e5d362122d207",
+      "receipt_sha256": "2180084a7b7c951550c2d2bb0f1b4f3115210575e0e521625d80e2c4adadf854",
+      "design_sha256": "ea9b63fb58fb5b3aae41b567a5860813b3761626d5ce94a264cc79d9840792bf"
+    },
+    "river-call-recalibration-20261127/train/snapshot-420/seed-344/positions.jsonl.gz": {
+      "ledger_sha256": "a339273420c57d470ed6627beb27c2d99719e6753f9660f946dbe26152da2c43",
+      "receipt_sha256": "bd066292b11b04bc316527ad9bb4e1893cc066f09c557ae92061994ff81fcd68",
+      "design_sha256": "ea9b63fb58fb5b3aae41b567a5860813b3761626d5ce94a264cc79d9840792bf"
+    }
+  },
+  "parent_selection_sha256": "266788f0468a7b9f870ac3f35d809d74bd60104b0b37f435b207f7810dde842f",
+  "parent_model_sha256": "d3d97fa79158dbc09d0a561505bc23970673db2204a68bdce1f3283a7ae1677d",
+  "parent_policy_sha256": {
+    "342": "24dc21b4f5b23a5e192d0879a374e9f82bbae3dc5faabff32b91d3c0c5433be5",
+    "343": "0258d6a581cc147cb54954a3622ae0548242003836b90007c7b68208d1c6aa80",
+    "344": "41f3840f8b078a0e85e63ddc01f4bbf5f75f064de00da6052d12ca1448ab53cf"
+  },
+  "parent_backup_sha256": "a789cabcc47d721a284abed739474cae7d2a9dd44dff00113807d870160501da",
+  "collection_source_sha256": {
+    "collect_poker_river_value_step.py": "e4bf7c2f4fb71e191018f238afabe392ce4df56b7b20a7e2adf04bd5e312b9d3",
+    "collect_poker_river_call_continuation.py": "91a89fd3cf0956d8958d59cad31b6cc1f7f8d178b43b3b501a2b8d3497503d1f",
+    "collect_poker_river_calls.py": "23a9d14bb3f9fd22dfe439db835dac8f458b9b5a35a720f0e6deb7c4ac275c0c",
+    "poker_river_call_diverse.py": "83d8ebd65b3f722e007d29fd9fea5cc8e76c1f2aeab30cd7e0d6739b7f525d20",
+    "poker_river_call_learning.py": "5dd137ac7564064df8af9c45fd858656c0099e21bb492a98785173337f676b59",
+    "poker_river_dominance.py": "d7bef73bac270f657abffe9dbe9bf2621e08580b23f19c3082c0efc284150170",
+    "poker_reference_opponents.py": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f",
+    "poker_solverlike_opponent.py": "3b6e09f11991266f60395162522fb0f451c667833ee023f9109a46095b9fa096"
+  },
+  "native_engine_sha256": "d2cf5885b92545b4ceda28d4dded0ec6e38ee0fe2fd5613c444787fa4a86b547",
+  "opponents": {
+    "public-fullhouse": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+    "solverlike": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+    "pressure": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f"
+  },
+  "collection": {
+    "holdout": {
+      "positions_per_cell": 256,
+      "ranges": {
+        "public-fullhouse": {
+          "342": [
+            2140000000,
+            2140250000
+          ],
+          "343": [
+            2140250000,
+            2140500000
+          ],
+          "344": [
+            2140500000,
+            2140750000
+          ]
+        },
+        "solverlike": {
+          "342": [
+            2140750000,
+            2141000000
+          ],
+          "343": [
+            2141000000,
+            2141250000
+          ],
+          "344": [
+            2141250000,
+            2141500000
+          ]
+        },
+        "pressure": {
+          "342": [
+            2141500000,
+            2141750000
+          ],
+          "343": [
+            2141750000,
+            2142000000
+          ],
+          "344": [
+            2142000000,
+            2142250000
+          ]
+        }
+      },
+      "original_deals": "Disjoint per seed and opponent, rotating hero seat"
+    }
+  },
+  "fit": {
+    "rows": 3840,
+    "strata": 15,
+    "confidence_z": 1.96,
+    "moderate_edge": 0.05,
+    "strong_edge": 0.15,
+    "bins": [
+      "call_moderate",
+      "call_strong",
+      "fold_moderate",
+      "fold_strong"
+    ],
+    "max_fraction": 0.35,
+    "bb_scale": 5,
+    "minimum_stratum_rows": 2,
+    "objective": "Fraction of remaining opposite passive mass. Within each direction/edge bin, learn from directional call-minus-fold BB times opposite probability under the selected parent. Equal weights per training stratum. Clip the stratified lower bound / 5 to [0,.35]. Set zero if any stratum has fewer than two bin observations."
+  },
+  "adoption": {
+    "primary_fields": [
+      "public-fullhouse",
+      "solverlike"
+    ],
+    "stress_field": "pressure",
+    "primary_lower_95_bb_per_eligible_above": 0,
+    "primary_bb_per_100_dealt_above": 0,
+    "stress_mean_bb_per_eligible_at_least": 0,
+    "stress_training_overlap": "Same river pressure rules, different pre-river lineup",
+    "attribution": "Also score a fixed .25 residual shift in the same direction and gate. Diagnostic only; never used to choose candidate."
+  },
+  "scope": "Only first heads-up river closing call/fold; preserve sampled raises and guaranteed calls."
+}

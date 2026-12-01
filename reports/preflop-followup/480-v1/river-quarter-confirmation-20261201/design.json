@@ -1,0 +1,161 @@
+{
+  "study": "river-quarter-confirmation-20261201",
+  "registered_utc": "2026-12-01T09:07:03.470537+00:00",
+  "seeds": [
+    342,
+    343,
+    344
+  ],
+  "hypothesis": "A fixed quarter of remaining opposite passive mass, conditional on the selected river model edge, improves play across declared fields on independent cards.",
+  "source": "Fixed before collecting any confirmation payoffs, following the diagnostic comparison from the separate four-bin fit. The prior fit retains its incomplete stress gate.",
+  "fractions": {
+    "call_moderate": 0.25,
+    "call_strong": 0.25,
+    "fold_moderate": 0.25,
+    "fold_strong": 0.25
+  },
+  "new_fits": 0,
+  "new_selfplay_iterations": 0,
+  "parent_selection_sha256": "266788f0468a7b9f870ac3f35d809d74bd60104b0b37f435b207f7810dde842f",
+  "parent_model_sha256": "d3d97fa79158dbc09d0a561505bc23970673db2204a68bdce1f3283a7ae1677d",
+  "parent_policy_sha256": {
+    "342": "24dc21b4f5b23a5e192d0879a374e9f82bbae3dc5faabff32b91d3c0c5433be5",
+    "343": "0258d6a581cc147cb54954a3622ae0548242003836b90007c7b68208d1c6aa80",
+    "344": "41f3840f8b078a0e85e63ddc01f4bbf5f75f064de00da6052d12ca1448ab53cf"
+  },
+  "learned_candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad",
+  "learned_policy_sha256": {
+    "342": "0240e34f15d186ca696e22d8302bdbd2175be374f79e8e293282a56662fb290a",
+    "343": "6d127619f6790da7ae52931ac2cd2602683851a6cb78b28bd121b00dc36f3977",
+    "344": "14d09bf4425a57494b50af8b27d9d981d8c8eeb1621d1989d900ad9383cfefb0"
+  },
+  "learned_model_sha256": "7a0f72e2eaeb41e52f37cf89013766d25f9504c13ce4ff9dcb1fdc54191bd4ca",
+  "first_stage_selection_sha256": "11b12dc892e3cb3e0355872d1c65bf0fd6013bb0dc32078da613135b4f54462d",
+  "collection_source_sha256": {
+    "register_poker_river_quarter.py": "c2c80263c11af5a4b140c7ad2314dd99a5e3a2adca899efc8f3e4c58a57df788",
+    "collect_poker_river_quarter.py": "d8ff87db8e9e0941fda28832e67a421aa9f7617ddb9a9bab472d181ec77fc959",
+    "collect_poker_river_calls.py": "23a9d14bb3f9fd22dfe439db835dac8f458b9b5a35a720f0e6deb7c4ac275c0c",
+    "evaluate_poker_river_value_step_coverage.py": "f198d0cff49cf4ef6cb38fd260f3fb5b691dc5328fe2a16348b1ebc830ac2a35",
+    "poker_river_value_step.py": "97a148f5fb339d4c8b164032ab21aa54286d745d7a943e6ba220f902f0ca6f64",
+    "poker_river_call_diverse.py": "83d8ebd65b3f722e007d29fd9fea5cc8e76c1f2aeab30cd7e0d6739b7f525d20",
+    "poker_river_call_learning.py": "5dd137ac7564064df8af9c45fd858656c0099e21bb492a98785173337f676b59",
+    "poker_river_dominance.py": "d7bef73bac270f657abffe9dbe9bf2621e08580b23f19c3082c0efc284150170",
+    "collect_poker_river_call_continuation.py": "91a89fd3cf0956d8958d59cad31b6cc1f7f8d178b43b3b501a2b8d3497503d1f",
+    "poker_reference_opponents.py": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f",
+    "poker_solverlike_opponent.py": "3b6e09f11991266f60395162522fb0f451c667833ee023f9109a46095b9fa096"
+  },
+  "native_engine_sha256": "d2cf5885b92545b4ceda28d4dded0ec6e38ee0fe2fd5613c444787fa4a86b547",
+  "opponents": {
+    "public-fullhouse": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+    "solverlike": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+    "fullhouse-river-pressure": "f2a239541010ee5aeceee0b6cc4ceb64a9ce91f62e023d1a119b266891ff1b89",
+    "solverlike-river-tight-value": "92b476d0ce90fcdf46723800dac052a82b7d40bee44d624f77bf4e40adf9bf4f",
+    "pressure": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f"
+  },
+  "holdout": {
+    "ranges": {
+      "public-fullhouse": {
+        "342": [
+          2160000000,
+          2160250000
+        ],
+        "343": [
+          2160250000,
+          2160500000
+        ],
+        "344": [
+          2160500000,
+          2160750000
+        ]
+      },
+      "solverlike": {
+        "342": [
+          2160750000,
+          2161000000
+        ],
+        "343": [
+          2161000000,
+          2161250000
+        ],
+        "344": [
+          2161250000,
+          2161500000
+        ]
+      },
+      "fullhouse-river-pressure": {
+        "342": [
+          2161500000,
+          2161750000
+        ],
+        "343": [
+          2161750000,
+          2162000000
+        ],
+        "344": [
+          2162000000,
+          2162250000
+        ]
+      },
+      "solverlike-river-tight-value": {
+        "342": [
+          2162250000,
+          2162500000
+        ],
+        "343": [
+          2162500000,
+          2162750000
+        ],
+        "344": [
+          2162750000,
+          2163000000
+        ]
+      },
+      "pressure": {
+        "342": [
+          2163000000,
+          2163250000
+        ],
+        "343": [
+          2163250000,
+          2163500000
+        ],
+        "344": [
+          2163500000,
+          2163750000
+        ]
+      }
+    },
+    "conditional_positions_per_seed": {
+      "public-fullhouse": 192,
+      "solverlike": 192,
+      "fullhouse-river-pressure": 128,
+      "solverlike-river-tight-value": 128
+    },
+    "pressure_deals_per_seed": 100000,
+    "unit": "disjoint original dealt hand",
+    "pressure_seats": "Reproducibly randomized uniform hero seat independent of cards",
+    "before_river": "Full table follows each indicated strategy on the specified streets"
+  },
+  "adoption": {
+    "primary_fields": [
+      "public-fullhouse",
+      "solverlike"
+    ],
+    "mixed_fields": [
+      "fullhouse-river-pressure",
+      "solverlike-river-tight-value"
+    ],
+    "pressure_field": "pressure",
+    "primary_lower_95_bb_per_decision_above": 0,
+    "primary_dealt_bb_per_100_above": 0,
+    "mixed_equal_field_dealt_bb_per_100_at_least": 0,
+    "four_field_dealt_bb_per_100_above": 0,
+    "pressure_max_upper_loss_bb_per_100": 1.0,
+    "pressure_family_alpha": 0.05,
+    "pressure_seed_count": 3,
+    "worst_case_bb_per_eligible": 150.0,
+    "pressure_bound": "Mean of per-seed one-sided Clopper-Pearson upper reach bounds, using alpha .05/3. Multiply by 100 hands and maximum absolute payoff change 150 BB (600 BB table chips times .25 passive mass).",
+    "learned_comparison": "Diagnostic only; original 11/27 selected policy is the deployment comparator.",
+    "failed_gate": "Keep the previous selected policy. No second candidate or retuning on these deals."
+  }
+}

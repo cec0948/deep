@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "frozen_utc": "2026-12-01T09:07:03.579563+00:00",
+  "design_sha256": "fd04714534af5324cca772669ee396707d9a03e3ff956724bfad6930b165a9b0",
+  "model_sha256": "64ba6b98341806c72ce4f839e60ce1905fa5e2270dd3f6fea7d708bb73625f75",
+  "policy_sha256": {
+    "342": "4903c2bfd835351995be0d4536ef34dc038a384f878de1efea3d06e4017f9fef",
+    "343": "e95bfbe724c32a6be2a86c432e844c13633cc9c912ed999e08ec29beff6fa620",
+    "344": "caa3f36887799e044bbe1da4d9bc485188376de100f0e6419c754c9643dfd8d9"
+  },
+  "fractions": {
+    "call_moderate": 0.25,
+    "call_strong": 0.25,
+    "fold_moderate": 0.25,
+    "fold_strong": 0.25
+  },
+  "fixed_configuration": true,
+  "new_fits": 0
+}

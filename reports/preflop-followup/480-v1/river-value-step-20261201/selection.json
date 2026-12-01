@@ -1,0 +1,111 @@
+{
+  "complete": true,
+  "evaluation_complete": false,
+  "adoption_eligible": false,
+  "outcome": "retained_parent_incomplete_pressure_coverage",
+  "completed_utc": "2026-12-01T09:03:03.361610+00:00",
+  "design_sha256": "5fb149e60661ef4efd039f095054466b2bb6d039ae355a44dcdb0a2ed26e255c",
+  "candidate_sha256": "c83b01284eea9e9ff31ebe8c6ae5da74eb6dee75b5429a57e82abe620b1972ad",
+  "model_sha256": "7a0f72e2eaeb41e52f37cf89013766d25f9504c13ce4ff9dcb1fdc54191bd4ca",
+  "scorer_sha256": "1f02fa6625d9ce4031e7ef67e198a8b68507181d63d49c3369c009eed3bf0183",
+  "closure_source_sha256": "0081f502b8939806c4937e3a7e11f29697f41d648a4ba9bd007bd75c0957df16",
+  "primary_evaluation_sha256": "448d162c4d86cc05ec234f49c7f4d695389c03ba3a88df39add583d87685af13",
+  "collection_status_sha256": "685d57abec13587c87abd960a7ef7059df86a994a4bb26a9ef6f94ea8050a3c0",
+  "selected": "parent",
+  "backend": "river-call-continuation",
+  "policy_sha256": {
+    "342": "24dc21b4f5b23a5e192d0879a374e9f82bbae3dc5faabff32b91d3c0c5433be5",
+    "343": "0258d6a581cc147cb54954a3622ae0548242003836b90007c7b68208d1c6aa80",
+    "344": "41f3840f8b078a0e85e63ddc01f4bbf5f75f064de00da6052d12ca1448ab53cf"
+  },
+  "gates": {
+    "primary_lower_positive": true,
+    "primary_dealt_positive": true,
+    "pressure_mean_nonnegative": null
+  },
+  "paired_gain": {
+    "mean": 0.12518656837644018,
+    "standard_error": 0.0156311277303229,
+    "lower": 0.0945495580250073,
+    "upper": 0.15582357872787306,
+    "deals": 1536,
+    "strata": 6,
+    "observed_contribution_bb_per_100": 0.29359974163306707,
+    "by_opponent": {
+      "public-fullhouse": {
+        "mean": 0.11481022422044708,
+        "standard_error": 0.024544528968237597,
+        "lower": 0.06670294744270139,
+        "upper": 0.16291750099819277,
+        "deals": 768,
+        "strata": 3,
+        "observed_contribution_bb_per_100": 0.2797620815493644
+      },
+      "solverlike": {
+        "mean": 0.13556291253243327,
+        "standard_error": 0.019362198072895125,
+        "lower": 0.09761300430955883,
+        "upper": 0.17351282075530772,
+        "deals": 768,
+        "strata": 3,
+        "observed_contribution_bb_per_100": 0.3074374017167698
+      }
+    },
+    "by_seed": {
+      "342": {
+        "mean": 0.16081719541548922,
+        "standard_error": 0.03175208664626049,
+        "lower": 0.09858310558881866,
+        "upper": 0.22305128524215978,
+        "deals": 512,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.20888008880250836
+      },
+      "343": {
+        "mean": 0.06509040735123947,
+        "standard_error": 0.019124144966284992,
+        "lower": 0.027607083217320888,
+        "upper": 0.10257373148515805,
+        "deals": 512,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.31046286686921404
+      },
+      "344": {
+        "mean": 0.14965210236259185,
+        "standard_error": 0.028723883094245967,
+        "lower": 0.09335329149786975,
+        "upper": 0.20595091322731396,
+        "deals": 512,
+        "strata": 2,
+        "observed_contribution_bb_per_100": 0.36145626922747887
+      }
+    }
+  },
+  "stress_gain": null,
+  "all_table_gain": null,
+  "stress_coverage": {
+    "342": {
+      "verified_scan_lower_bound": 206000,
+      "observed_positions_at_last_progress": 0,
+      "range_exhausted": false,
+      "progress_sha256": "4bb4ebf26be76d935663ec925077e55c9bbf43a6c0edfd23d66cd33118b15adc"
+    },
+    "343": {
+      "verified_scan_lower_bound": 218000,
+      "observed_positions_at_last_progress": 0,
+      "range_exhausted": false,
+      "progress_sha256": "89c6fa467b6cdc20d48bf49a8fa411f1b9aacdc78415da3285845c9e78ceab1a"
+    },
+    "344": {
+      "verified_scan_lower_bound": 250000,
+      "observed_positions_at_last_progress": 1,
+      "range_exhausted": true,
+      "progress_sha256": "38672826d2f97d8d7c87abd95665475b498c552eb4d6795d606d465fed072671"
+    }
+  },
+  "evaluated_cells": 6,
+  "planned_cells": 9,
+  "scored_primary_deals": 1536,
+  "primary_attempted_deals": 72526,
+  "whole_game_win_rate_measured": false
+}
