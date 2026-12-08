@@ -1,0 +1,156 @@
+{
+  "complete": true,
+  "frozen_utc": "2026-12-08T07:17:22.771436+00:00",
+  "design_sha256": "5a3df1f88e8c3d433b3c0a7f37534870f952dee45142aba9eebe50c9672cf75d",
+  "source_design_sha256": "ada7722c23b26a4dd6dbccb90276855ddffe1d8fd026afb621e5a8e62c2eca12",
+  "model_sha256": "714fcbac49dfd190751bfbab974a6737d8993d8a8a1588d81ea55c44bd55baab",
+  "parent_model_sha256": "64ba6b98341806c72ce4f839e60ce1905fa5e2270dd3f6fea7d708bb73625f75",
+  "policy_sha256": {
+    "342": "6ac54b2dc60db1c48d3e0cd407c488b97babc0516797e805e0adb99b6f41d741",
+    "343": "d6ff7f050dc19bad9a32129bec1afafba43fa63ef26ab82b9803b1f2139a0c67",
+    "344": "d66770c0d44934e6e6a329ac458225b7be9c014b5587d8575901b5cb72e4d4db"
+  },
+  "training_positions": 2304,
+  "training_strata": 9,
+  "native_settlements": 4608,
+  "new_training_deals": 0,
+  "new_selfplay_iterations": 0,
+  "fractions": {
+    "below_35": 0.08065356087343878,
+    "35_to_60": 0.27285812459859193,
+    "60_to_80": 0.0,
+    "80_plus": 0.0
+  },
+  "bins": {
+    "below_35": {
+      "eligible_for_fit": true,
+      "fraction": 0.08065356087343878,
+      "full_step_gain_bb": {
+        "mean": 1.1155241385664327,
+        "standard_error": 0.486845416744671,
+        "lower": 0.16130712174687756,
+        "upper": 2.069741155385988,
+        "deals": 641,
+        "strata": 9
+      },
+      "rows": 641,
+      "with_half_pot_bet": 347,
+      "per_cell_counts": {
+        "pressure/342": 73,
+        "tight-value/342": 80,
+        "snapshot-420/342": 76,
+        "pressure/343": 58,
+        "tight-value/343": 46,
+        "snapshot-420/343": 61,
+        "pressure/344": 95,
+        "tight-value/344": 78,
+        "snapshot-420/344": 74
+      }
+    },
+    "35_to_60": {
+      "eligible_for_fit": true,
+      "fraction": 0.27285812459859193,
+      "full_step_gain_bb": {
+        "mean": 1.6623808334037238,
+        "standard_error": 0.5697268286768061,
+        "lower": 0.5457162491971839,
+        "upper": 2.7790454176102637,
+        "deals": 612,
+        "strata": 9
+      },
+      "rows": 612,
+      "with_half_pot_bet": 385,
+      "per_cell_counts": {
+        "pressure/342": 84,
+        "tight-value/342": 79,
+        "snapshot-420/342": 64,
+        "pressure/343": 71,
+        "tight-value/343": 62,
+        "snapshot-420/343": 66,
+        "pressure/344": 56,
+        "tight-value/344": 62,
+        "snapshot-420/344": 68
+      }
+    },
+    "60_to_80": {
+      "eligible_for_fit": false,
+      "fraction": 0.0,
+      "full_step_gain_bb": null,
+      "rows": 503,
+      "with_half_pot_bet": 413,
+      "per_cell_counts": {
+        "pressure/342": 50,
+        "tight-value/342": 40,
+        "snapshot-420/342": 54,
+        "pressure/343": 73,
+        "tight-value/343": 69,
+        "snapshot-420/343": 59,
+        "pressure/344": 44,
+        "tight-value/344": 48,
+        "snapshot-420/344": 66
+      }
+    },
+    "80_plus": {
+      "eligible_for_fit": false,
+      "fraction": 0.0,
+      "full_step_gain_bb": null,
+      "rows": 548,
+      "with_half_pot_bet": 487,
+      "per_cell_counts": {
+        "pressure/342": 49,
+        "tight-value/342": 57,
+        "snapshot-420/342": 62,
+        "pressure/343": 54,
+        "tight-value/343": 79,
+        "snapshot-420/343": 70,
+        "pressure/344": 61,
+        "tight-value/344": 68,
+        "snapshot-420/344": 48
+      }
+    }
+  },
+  "training_sources": {
+    "pressure/342": {
+      "receipt_sha256": "c47bfdc06c090212d1e9100d19533e3673500cd8805d307fd80ed0465dad284a",
+      "ledger_sha256": "4c0d68654dbf5351fdda132bc157d293a2b51d881d586525e5f34c3656b2eb51"
+    },
+    "pressure/343": {
+      "receipt_sha256": "43af4ee10482d3b9261b70df6144e6faf357f6630ff988513462a5dd115dcca8",
+      "ledger_sha256": "9c3a28eaf3a46b677b530aa96a7dba2f0f6e5d763dc1f7a16c8f0ccf2bc41197"
+    },
+    "pressure/344": {
+      "receipt_sha256": "13abcd5fa55999029e004ac397d5fe4f3d0121b775f6f899f37b73c4ab4cf4f7",
+      "ledger_sha256": "693c71be2f051c358f85734ae7bc0ac6b6bc914a03bcce112b54c8ec24fb8214"
+    },
+    "tight-value/342": {
+      "receipt_sha256": "8a4976420cae575f0cc11c6145c69931a7f45981305ac0be61b18213c58ad5cf",
+      "ledger_sha256": "96e0232a984937153bde190df344bdff0c0aa4e3962072536b33e4a5dfca7f39"
+    },
+    "tight-value/343": {
+      "receipt_sha256": "154c1f75e8ba766d337e3672a012773b449b4849d9da9e52c22369e798c11ee0",
+      "ledger_sha256": "2d65ae5dfe0460ab92a0161a76f2ec9b4e7ff8c06862aa0263614934e496043e"
+    },
+    "tight-value/344": {
+      "receipt_sha256": "4d27a2a4f7adc3c9821a32d3804741cf2a24c2819f8ca1f7ccda2894a9ee7977",
+      "ledger_sha256": "1d8d933fc491048ba368f34ae737736fde1b3f35567d3201a835ca40332fd0b0"
+    },
+    "snapshot-420/342": {
+      "receipt_sha256": "5ba5c123a1c4d3a9c26358792596178ac1a168d6e66b2cdb5c52bb629e06e055",
+      "ledger_sha256": "001be927af18dbd5c75d76154bce58fd7f4ee18b4ed2d30d50e61fe8e1544ff1"
+    },
+    "snapshot-420/343": {
+      "receipt_sha256": "261b4e1e1012a376781719fd957f96bfacdb8e3782f9bc7c171479a6468d51be",
+      "ledger_sha256": "bc33619c6c9ba8831751a3b3d09996657358f3647d15047d4b3729eb6f1e8234"
+    },
+    "snapshot-420/344": {
+      "receipt_sha256": "5280e1b963edfde216603a1cb5dd4dc8ea2e5d6661687e304aca745ed09676f0",
+      "ledger_sha256": "330b8009647829ce9e2980842205a89f89f58f8da32e879788e6891166b79cf7"
+    }
+  },
+  "sources": {
+    "fit_poker_river_bet_restraint.py": "c9fddb5bbadb4fba994cf1b2ac0869fb087cdff32816af764e081d9e6f0d0e2f",
+    "fit_poker_river_checked_bet.py": "a0c8d351e6d2967b260011a0aa035b7a5be07fcb427c7e8257a7f2bc955ddb5e",
+    "poker_river_bet_restraint.py": "c093f694ee4c6c1887f7d95c29a5288d3464073a736f21850aba176ebe437809",
+    "poker_river_checked_bet.py": "704590cf75aea66dfba078a751fb1f5c1df0c9db4b4cc6f9ba710430cdbafca1"
+  }
+}

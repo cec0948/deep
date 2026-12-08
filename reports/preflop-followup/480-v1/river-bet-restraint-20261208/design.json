@@ -1,0 +1,207 @@
+{
+  "study": "river-bet-restraint-20261208",
+  "registered_utc": "2026-12-08T07:16:46.670279+00:00",
+  "seeds": [
+    342,
+    343,
+    344
+  ],
+  "source_design_sha256": "ada7722c23b26a4dd6dbccb90276855ddffe1d8fd026afb621e5a8e62c2eca12",
+  "source_selection_sha256": "c8df61bd26b241f519571a219760cb5f6716e2fde6e69904198439031d199048",
+  "parent_model_sha256": "64ba6b98341806c72ce4f839e60ce1905fa5e2270dd3f6fea7d708bb73625f75",
+  "parent_selection_sha256": "b81eea21ab4afc80510dfb734767a38b92d815cc271c7e211aa80b54c35f0f16",
+  "parent_policy_sha256": {
+    "342": "4903c2bfd835351995be0d4536ef34dc038a384f878de1efea3d06e4017f9fef",
+    "343": "e95bfbe724c32a6be2a86c432e844c13633cc9c912ed999e08ec29beff6fa620",
+    "344": "caa3f36887799e044bbe1da4d9bc485188376de100f0e6419c754c9643dfd8d9"
+  },
+  "parent_backup_sha256": "013b5377469c346f4325060e6e87689f93726d786087b12e01a2cd9f83b1afca",
+  "native_engine_sha256": "d2cf5885b92545b4ceda28d4dded0ec6e38ee0fe2fd5613c444787fa4a86b547",
+  "training_sources": {
+    "pressure/342": {
+      "receipt_sha256": "c47bfdc06c090212d1e9100d19533e3673500cd8805d307fd80ed0465dad284a",
+      "ledger_sha256": "4c0d68654dbf5351fdda132bc157d293a2b51d881d586525e5f34c3656b2eb51"
+    },
+    "pressure/343": {
+      "receipt_sha256": "43af4ee10482d3b9261b70df6144e6faf357f6630ff988513462a5dd115dcca8",
+      "ledger_sha256": "9c3a28eaf3a46b677b530aa96a7dba2f0f6e5d763dc1f7a16c8f0ccf2bc41197"
+    },
+    "pressure/344": {
+      "receipt_sha256": "13abcd5fa55999029e004ac397d5fe4f3d0121b775f6f899f37b73c4ab4cf4f7",
+      "ledger_sha256": "693c71be2f051c358f85734ae7bc0ac6b6bc914a03bcce112b54c8ec24fb8214"
+    },
+    "tight-value/342": {
+      "receipt_sha256": "8a4976420cae575f0cc11c6145c69931a7f45981305ac0be61b18213c58ad5cf",
+      "ledger_sha256": "96e0232a984937153bde190df344bdff0c0aa4e3962072536b33e4a5dfca7f39"
+    },
+    "tight-value/343": {
+      "receipt_sha256": "154c1f75e8ba766d337e3672a012773b449b4849d9da9e52c22369e798c11ee0",
+      "ledger_sha256": "2d65ae5dfe0460ab92a0161a76f2ec9b4e7ff8c06862aa0263614934e496043e"
+    },
+    "tight-value/344": {
+      "receipt_sha256": "4d27a2a4f7adc3c9821a32d3804741cf2a24c2819f8ca1f7ccda2894a9ee7977",
+      "ledger_sha256": "1d8d933fc491048ba368f34ae737736fde1b3f35567d3201a835ca40332fd0b0"
+    },
+    "snapshot-420/342": {
+      "receipt_sha256": "5ba5c123a1c4d3a9c26358792596178ac1a168d6e66b2cdb5c52bb629e06e055",
+      "ledger_sha256": "001be927af18dbd5c75d76154bce58fd7f4ee18b4ed2d30d50e61fe8e1544ff1"
+    },
+    "snapshot-420/343": {
+      "receipt_sha256": "261b4e1e1012a376781719fd957f96bfacdb8e3782f9bc7c171479a6468d51be",
+      "ledger_sha256": "bc33619c6c9ba8831751a3b3d09996657358f3647d15047d4b3729eb6f1e8234"
+    },
+    "snapshot-420/344": {
+      "receipt_sha256": "5280e1b963edfde216603a1cb5dd4dc8ea2e5d6661687e304aca745ed09676f0",
+      "ledger_sha256": "330b8009647829ce9e2980842205a89f89f58f8da32e879788e6891166b79cf7"
+    }
+  },
+  "collection": {
+    "holdout": {
+      "positions_per_cell": {
+        "public-fullhouse": 256,
+        "solverlike": 256,
+        "fullhouse-river-pressure": 160,
+        "solverlike-river-tight-value": 160
+      },
+      "ranges": {
+        "public-fullhouse": {
+          "342": [
+            2220000000,
+            2220500000
+          ],
+          "343": [
+            2220500000,
+            2221000000
+          ],
+          "344": [
+            2221000000,
+            2221500000
+          ]
+        },
+        "solverlike": {
+          "342": [
+            2221500000,
+            2222000000
+          ],
+          "343": [
+            2222000000,
+            2222500000
+          ],
+          "344": [
+            2222500000,
+            2223000000
+          ]
+        },
+        "fullhouse-river-pressure": {
+          "342": [
+            2223000000,
+            2223500000
+          ],
+          "343": [
+            2223500000,
+            2224000000
+          ],
+          "344": [
+            2224000000,
+            2224500000
+          ]
+        },
+        "solverlike-river-tight-value": {
+          "342": [
+            2224500000,
+            2225000000
+          ],
+          "343": [
+            2225000000,
+            2225500000
+          ],
+          "344": [
+            2225500000,
+            2226000000
+          ]
+        }
+      }
+    }
+  },
+  "opponents": {
+    "holdout": {
+      "public-fullhouse": {
+        "342": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+        "343": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+        "344": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295"
+      },
+      "solverlike": {
+        "342": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+        "343": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+        "344": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240"
+      },
+      "fullhouse-river-pressure": {
+        "342": "f2a239541010ee5aeceee0b6cc4ceb64a9ce91f62e023d1a119b266891ff1b89",
+        "343": "f2a239541010ee5aeceee0b6cc4ceb64a9ce91f62e023d1a119b266891ff1b89",
+        "344": "f2a239541010ee5aeceee0b6cc4ceb64a9ce91f62e023d1a119b266891ff1b89"
+      },
+      "solverlike-river-tight-value": {
+        "342": "92b476d0ce90fcdf46723800dac052a82b7d40bee44d624f77bf4e40adf9bf4f",
+        "343": "92b476d0ce90fcdf46723800dac052a82b7d40bee44d624f77bf4e40adf9bf4f",
+        "344": "92b476d0ce90fcdf46723800dac052a82b7d40bee44d624f77bf4e40adf9bf4f"
+      }
+    }
+  },
+  "sources": {
+    "collect_poker_river_checked_bet.py": "a376646fa104e9f8d89f61a5ce271a7b8122fba8a2312a4c251caf6d766d6606",
+    "poker_river_checked_bet.py": "704590cf75aea66dfba078a751fb1f5c1df0c9db4b4cc6f9ba710430cdbafca1",
+    "sample_poker_river_checked_bet.py": "5cf3d4b2635c2c0b9e65fd2949b450b6f14fcc70d5b20aa93eed305a6a221089",
+    "fit_poker_river_checked_bet.py": "a0c8d351e6d2967b260011a0aa035b7a5be07fcb427c7e8257a7f2bc955ddb5e",
+    "poker_river_value_step.py": "97a148f5fb339d4c8b164032ab21aa54286d745d7a943e6ba220f902f0ca6f64",
+    "poker_river_call_learning.py": "5dd137ac7564064df8af9c45fd858656c0099e21bb492a98785173337f676b59",
+    "collect_poker_river_call_continuation.py": "91a89fd3cf0956d8958d59cad31b6cc1f7f8d178b43b3b501a2b8d3497503d1f",
+    "collect_poker_river_quarter.py": "d8ff87db8e9e0941fda28832e67a421aa9f7617ddb9a9bab472d181ec77fc959",
+    "evaluate_poker_river_value_step_coverage.py": "f198d0cff49cf4ef6cb38fd260f3fb5b691dc5328fe2a16348b1ebc830ac2a35",
+    "poker_reference_opponents.py": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f",
+    "poker_solverlike_opponent.py": "3b6e09f11991266f60395162522fb0f451c667833ee023f9109a46095b9fa096",
+    "train_poker_flop_repair.py": "11f800bf7bdc2a484be0ce964ed91bf110709eae5363ced5ce50af1ccdfc052d",
+    "collect_poker_river_bet_restraint.py": "6df85d63a0b134b944919d381bcd00cdc39c1fdfa458182f29ae94658972fb7d",
+    "poker_river_bet_restraint.py": "c093f694ee4c6c1887f7d95c29a5288d3464073a736f21850aba176ebe437809",
+    "fit_poker_river_bet_restraint.py": "c9fddb5bbadb4fba994cf1b2ac0869fb087cdff32816af764e081d9e6f0d0e2f"
+  },
+  "fit": {
+    "bins": [
+      "below_35",
+      "35_to_60",
+      "60_to_80",
+      "80_plus"
+    ],
+    "equity_edges": [
+      0.35,
+      0.6,
+      0.8
+    ],
+    "max_fraction": 0.5,
+    "bb_scale": 2.0,
+    "confidence_z": 1.96,
+    "minimum_stratum_rows": 2,
+    "objective": "Move original exact half-pot bet mass to check only for first two equity bins. Fit lower 95% per-stratum mean original target probability times (check-bet) BB / 2, clipped to [0,.5]. Other bins remain zero.",
+    "active_bins": [
+      "below_35",
+      "35_to_60"
+    ]
+  },
+  "adoption": {
+    "primary_fields": [
+      "public-fullhouse",
+      "solverlike"
+    ],
+    "mixed_fields": [
+      "fullhouse-river-pressure",
+      "solverlike-river-tight-value"
+    ],
+    "primary_lower_95_bb_per_decision_above": 0,
+    "primary_dealt_bb_per_100_above": 0,
+    "mixed_equal_field_dealt_bb_per_100_at_least": 0,
+    "four_field_dealt_bb_per_100_above": 0,
+    "diagnostic": "Move a fixed .25 of original exact bet mass to check in the two weak bins; diagnostic only."
+  },
+  "unit": "One original unique deal; deterministic seed and rotating hero; equal field/seed weights.",
+  "limitations": "Training includes river pressure/tight-value rules under historical earlier streets;mixed holdout fields measure transfer to different pre-river distributions.",
+  "changes": "Adjust the exact half-pot bet after the opponent checks and hero closes the river. Two decisions have independently computable terminal returns on one deal. Previous test cards are excluded from fitting and all adoption estimates."
+}

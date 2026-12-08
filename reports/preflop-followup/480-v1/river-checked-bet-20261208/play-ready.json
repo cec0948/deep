@@ -1,0 +1,54 @@
+{
+  "complete": true,
+  "completed_utc": "2026-12-08T07:14:09.108260+00:00",
+  "evaluation_complete": true,
+  "selected": "parent",
+  "backend": "river-value-step",
+  "design_sha256": "ada7722c23b26a4dd6dbccb90276855ddffe1d8fd026afb621e5a8e62c2eca12",
+  "selection_sha256": "c8df61bd26b241f519571a219760cb5f6716e2fde6e69904198439031d199048",
+  "policy_sha256": {
+    "342": "4903c2bfd835351995be0d4536ef34dc038a384f878de1efea3d06e4017f9fef",
+    "343": "e95bfbe724c32a6be2a86c432e844c13633cc9c912ed999e08ec29beff6fa620",
+    "344": "caa3f36887799e044bbe1da4d9bc485188376de100f0e6419c754c9643dfd8d9"
+  },
+  "protocol": {
+    "342": {
+      "valid_requests": [
+        "preflop",
+        "flop",
+        "turn",
+        "river",
+        "checked_to_river"
+      ],
+      "malformed_request_rejected": true,
+      "policy_sha256": "4903c2bfd835351995be0d4536ef34dc038a384f878de1efea3d06e4017f9fef",
+      "closing_fixture_has_candidate_change": true
+    },
+    "343": {
+      "valid_requests": [
+        "preflop",
+        "flop",
+        "turn",
+        "river",
+        "checked_to_river"
+      ],
+      "malformed_request_rejected": true,
+      "policy_sha256": "e95bfbe724c32a6be2a86c432e844c13633cc9c912ed999e08ec29beff6fa620",
+      "closing_fixture_has_candidate_change": true
+    },
+    "344": {
+      "valid_requests": [
+        "preflop",
+        "flop",
+        "turn",
+        "river",
+        "checked_to_river"
+      ],
+      "malformed_request_rejected": true,
+      "policy_sha256": "caa3f36887799e044bbe1da4d9bc485188376de100f0e6419c754c9643dfd8d9",
+      "closing_fixture_has_candidate_change": true
+    }
+  },
+  "normal_jsonl_decisions": 15,
+  "rejected_malformed_requests": 3
+}

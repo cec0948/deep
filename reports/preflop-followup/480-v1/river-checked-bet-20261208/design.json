@@ -1,0 +1,228 @@
+{
+  "study": "river-checked-bet-20261208",
+  "registered_utc": "2026-12-08T07:05:59.074446+00:00",
+  "seeds": [
+    342,
+    343,
+    344
+  ],
+  "parent_selection_sha256": "b81eea21ab4afc80510dfb734767a38b92d815cc271c7e211aa80b54c35f0f16",
+  "parent_model_sha256": "64ba6b98341806c72ce4f839e60ce1905fa5e2270dd3f6fea7d708bb73625f75",
+  "parent_policy_sha256": {
+    "342": "4903c2bfd835351995be0d4536ef34dc038a384f878de1efea3d06e4017f9fef",
+    "343": "e95bfbe724c32a6be2a86c432e844c13633cc9c912ed999e08ec29beff6fa620",
+    "344": "caa3f36887799e044bbe1da4d9bc485188376de100f0e6419c754c9643dfd8d9"
+  },
+  "parent_backup_sha256": "013b5377469c346f4325060e6e87689f93726d786087b12e01a2cd9f83b1afca",
+  "collection": {
+    "train": {
+      "positions_per_cell": {
+        "pressure": 256,
+        "tight-value": 256,
+        "snapshot-420": 256
+      },
+      "ranges": {
+        "pressure": {
+          "342": [
+            2200000000,
+            2200500000
+          ],
+          "343": [
+            2200500000,
+            2201000000
+          ],
+          "344": [
+            2201000000,
+            2201500000
+          ]
+        },
+        "tight-value": {
+          "342": [
+            2201500000,
+            2202000000
+          ],
+          "343": [
+            2202000000,
+            2202500000
+          ],
+          "344": [
+            2202500000,
+            2203000000
+          ]
+        },
+        "snapshot-420": {
+          "342": [
+            2203000000,
+            2203500000
+          ],
+          "343": [
+            2203500000,
+            2204000000
+          ],
+          "344": [
+            2204000000,
+            2204500000
+          ]
+        }
+      }
+    },
+    "holdout": {
+      "positions_per_cell": {
+        "public-fullhouse": 192,
+        "solverlike": 192,
+        "fullhouse-river-pressure": 128,
+        "solverlike-river-tight-value": 128
+      },
+      "ranges": {
+        "public-fullhouse": {
+          "342": [
+            2204500000,
+            2205000000
+          ],
+          "343": [
+            2205000000,
+            2205500000
+          ],
+          "344": [
+            2205500000,
+            2206000000
+          ]
+        },
+        "solverlike": {
+          "342": [
+            2206000000,
+            2206500000
+          ],
+          "343": [
+            2206500000,
+            2207000000
+          ],
+          "344": [
+            2207000000,
+            2207500000
+          ]
+        },
+        "fullhouse-river-pressure": {
+          "342": [
+            2207500000,
+            2208000000
+          ],
+          "343": [
+            2208000000,
+            2208500000
+          ],
+          "344": [
+            2208500000,
+            2209000000
+          ]
+        },
+        "solverlike-river-tight-value": {
+          "342": [
+            2209000000,
+            2209500000
+          ],
+          "343": [
+            2209500000,
+            2210000000
+          ],
+          "344": [
+            2210000000,
+            2210500000
+          ]
+        }
+      }
+    }
+  },
+  "opponents": {
+    "train": {
+      "pressure": {
+        "342": "9f9593be7047e2197ce47251b9797b1a04892eb292d6e8d1ce9ea788a1a2d418",
+        "343": "6ac30bd63f628e1a4255e1c23d97828c371dc1a605db4262cbf467e820f5df8e",
+        "344": "df88a0ef90f6756a4d1a7c948e629469126fe8aae19506a69aa5309aeac45b8d"
+      },
+      "tight-value": {
+        "342": "9f9593be7047e2197ce47251b9797b1a04892eb292d6e8d1ce9ea788a1a2d418",
+        "343": "6ac30bd63f628e1a4255e1c23d97828c371dc1a605db4262cbf467e820f5df8e",
+        "344": "df88a0ef90f6756a4d1a7c948e629469126fe8aae19506a69aa5309aeac45b8d"
+      },
+      "snapshot-420": {
+        "342": "1db93a4f5bbf91f2623843b5821216023cf2b6043afef8c0d89f33ed2d79d63a",
+        "343": "68fab6383daab9b3c5efea48f37ce609979e2f0f18cfb616f08887eee58f0a4c",
+        "344": "f5d6f39ab8a652593aa8d72bb02b4f4d42765fe414c9fcb9d1eca4de0dc98f5a"
+      }
+    },
+    "holdout": {
+      "public-fullhouse": {
+        "342": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+        "343": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+        "344": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295"
+      },
+      "solverlike": {
+        "342": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+        "343": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+        "344": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240"
+      },
+      "fullhouse-river-pressure": {
+        "342": "f2a239541010ee5aeceee0b6cc4ceb64a9ce91f62e023d1a119b266891ff1b89",
+        "343": "f2a239541010ee5aeceee0b6cc4ceb64a9ce91f62e023d1a119b266891ff1b89",
+        "344": "f2a239541010ee5aeceee0b6cc4ceb64a9ce91f62e023d1a119b266891ff1b89"
+      },
+      "solverlike-river-tight-value": {
+        "342": "92b476d0ce90fcdf46723800dac052a82b7d40bee44d624f77bf4e40adf9bf4f",
+        "343": "92b476d0ce90fcdf46723800dac052a82b7d40bee44d624f77bf4e40adf9bf4f",
+        "344": "92b476d0ce90fcdf46723800dac052a82b7d40bee44d624f77bf4e40adf9bf4f"
+      }
+    }
+  },
+  "native_engine_sha256": "d2cf5885b92545b4ceda28d4dded0ec6e38ee0fe2fd5613c444787fa4a86b547",
+  "sources": {
+    "collect_poker_river_checked_bet.py": "a376646fa104e9f8d89f61a5ce271a7b8122fba8a2312a4c251caf6d766d6606",
+    "poker_river_checked_bet.py": "704590cf75aea66dfba078a751fb1f5c1df0c9db4b4cc6f9ba710430cdbafca1",
+    "sample_poker_river_checked_bet.py": "5cf3d4b2635c2c0b9e65fd2949b450b6f14fcc70d5b20aa93eed305a6a221089",
+    "fit_poker_river_checked_bet.py": "a0c8d351e6d2967b260011a0aa035b7a5be07fcb427c7e8257a7f2bc955ddb5e",
+    "poker_river_value_step.py": "97a148f5fb339d4c8b164032ab21aa54286d745d7a943e6ba220f902f0ca6f64",
+    "poker_river_call_learning.py": "5dd137ac7564064df8af9c45fd858656c0099e21bb492a98785173337f676b59",
+    "collect_poker_river_call_continuation.py": "91a89fd3cf0956d8958d59cad31b6cc1f7f8d178b43b3b501a2b8d3497503d1f",
+    "collect_poker_river_quarter.py": "d8ff87db8e9e0941fda28832e67a421aa9f7617ddb9a9bab472d181ec77fc959",
+    "evaluate_poker_river_value_step_coverage.py": "f198d0cff49cf4ef6cb38fd260f3fb5b691dc5328fe2a16348b1ebc830ac2a35",
+    "poker_reference_opponents.py": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f",
+    "poker_solverlike_opponent.py": "3b6e09f11991266f60395162522fb0f451c667833ee023f9109a46095b9fa096",
+    "train_poker_flop_repair.py": "11f800bf7bdc2a484be0ce964ed91bf110709eae5363ced5ce50af1ccdfc052d"
+  },
+  "fit": {
+    "bins": [
+      "below_35",
+      "35_to_60",
+      "60_to_80",
+      "80_plus"
+    ],
+    "equity_edges": [
+      0.35,
+      0.6,
+      0.8
+    ],
+    "max_fraction": 0.5,
+    "bb_scale": 2.0,
+    "confidence_z": 1.96,
+    "minimum_stratum_rows": 2,
+    "objective": "Per visible equity bin, learn from terminal bet minus check BB times the incumbent check mass. Equal training field/seed strata. Set fraction to clip((mean - 1.96*stratified_SE)/2,0,.5), or zero for a sparse bin."
+  },
+  "adoption": {
+    "primary_fields": [
+      "public-fullhouse",
+      "solverlike"
+    ],
+    "mixed_fields": [
+      "fullhouse-river-pressure",
+      "solverlike-river-tight-value"
+    ],
+    "primary_lower_95_bb_per_decision_above": 0,
+    "primary_dealt_bb_per_100_above": 0,
+    "mixed_equal_field_dealt_bb_per_100_at_least": 0,
+    "four_field_dealt_bb_per_100_above": 0,
+    "diagnostic": "Uniform 25% shift to same legal bet, no role in adoption."
+  },
+  "unit": "One original unique deal; deterministic seed and rotating hero; equal field/seed weights.",
+  "changes": "Adjust original check mass only after opponent checks and hero can close the river. Bet is half current pot, rounded to a legal target. Evaluate all legal responses to terminal, respecting re-raises. Alternative actions use the same original cards.",
+  "limitations": "Training includes river pressure/tight-value rules under historical earlier streets;mixed holdout fields measure transfer to different pre-river distributions."
+}
