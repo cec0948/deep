@@ -1,0 +1,17 @@
+{
+  "registered_utc": "2026-12-14T00:23:06.455213+00:00",
+  "progress_design_sha256": "63b14fb444152e46f116632ae96a6f4c4a9046fef5c7060442b9c9d86d7da4a5",
+  "response_design_sha256": "47a85fa394d5a756108178501dd8e5be48edca82878578707d4702d2b4d46996",
+  "evaluator_sha256": "f8fb0f90501eb9b58045570a0cdc05932a835a405d9795708a16d83674db092d",
+  "runtime_sha256": "5cabc81bc7ea2b43bec29e709031552917f228328816d46c5591338452bf2f54",
+  "condition": "Use only the published play policy after independent selection. No change to adoption.",
+  "procedure": "If the incumbent is retained, verify its play hashes and reuse the full results. If promoted, replay December 1 trajectories and rescore the eligible river decisions. Assert that any sampled change is between passive closing actions, then check the new terminal utility. Use the same seats, seeds, fields and independent card blocks.",
+  "comparisons": [
+    "initial",
+    "after1",
+    "after60",
+    "after120",
+    "selected"
+  ],
+  "units": "BB/100"
+}

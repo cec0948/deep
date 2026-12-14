@@ -1,0 +1,89 @@
+{
+  "diagnostic_only": true,
+  "affects_selection": false,
+  "original_blocks": 2000,
+  "field": "public-fullhouse",
+  "policy": "dec01",
+  "groups": {
+    "walk": {
+      "blocks": 0,
+      "score_bb_per_100": null
+    },
+    "limped": {
+      "blocks": 262,
+      "score_bb_per_100": {
+        "mean": -132.7290076335878,
+        "ci95_half_width": 326.0964634752943,
+        "lower": -458.8254711088821,
+        "upper": 193.3674558417065
+      },
+      "action_counts": {
+        "check": 376,
+        "raise": 410
+      }
+    },
+    "one_raise_alone": {
+      "blocks": 1097,
+      "score_bb_per_100": {
+        "mean": -112.76967487085992,
+        "ci95_half_width": 118.20304111701039,
+        "lower": -230.9727159878703,
+        "upper": 5.43336624615047
+      },
+      "action_counts": {
+        "fold": 1699,
+        "call": 1018,
+        "raise": 574
+      },
+      "vs_immediate_fold_bb_per_100": {
+        "mean": -12.769674870859918,
+        "ci95_half_width": 118.20304111701039,
+        "lower": -130.97271598787032,
+        "upper": 105.43336624615047
+      }
+    },
+    "one_raise_multiway": {
+      "blocks": 321,
+      "score_bb_per_100": {
+        "mean": -215.38110072689514,
+        "ci95_half_width": 247.62018453654272,
+        "lower": -463.00128526343786,
+        "upper": 32.23908380964758
+      },
+      "action_counts": {
+        "fold": 631,
+        "call": 209,
+        "raise": 123
+      },
+      "vs_immediate_fold_bb_per_100": {
+        "mean": -115.38110072689514,
+        "ci95_half_width": 247.62018453654272,
+        "lower": -363.00128526343786,
+        "upper": 132.23908380964758
+      }
+    },
+    "multiple_raises": {
+      "blocks": 320,
+      "score_bb_per_100": {
+        "mean": -113.66250000000001,
+        "ci95_half_width": 275.6519797832189,
+        "lower": -389.3144797832189,
+        "upper": 161.98947978321888
+      },
+      "action_counts": {
+        "fold": 667,
+        "call": 160,
+        "raise": 133
+      },
+      "vs_immediate_fold_bb_per_100": {
+        "mean": -13.662500000000001,
+        "ci95_half_width": 275.6519797832189,
+        "lower": -289.3144797832189,
+        "upper": 261.9894797832189
+      }
+    }
+  },
+  "source_sha256": "386c44153157fdd368bb74d1343e52dd3bb8adffabca2926650f365784215785",
+  "script_sha256": "5c2f9f0057b0469aba28a44a922dee8657fd54b0c9cf6733daff916022d4abef",
+  "notes": "Exposures defined before first BB decision. All subsequent play included. Fold costs 1 BB when facing a raise. Intervals use original cards, counts include three fixed policies. Exploratory, no multiple-comparison correction."
+}

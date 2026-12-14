@@ -1,0 +1,157 @@
+{
+  "complete": true,
+  "completed_utc": "2026-12-14T00:37:56.894682+00:00",
+  "field": "public-fullhouse",
+  "original_card_blocks": 2000,
+  "units": "BB/100 at each seat",
+  "source": {
+    "benchmark_sha256": "386c44153157fdd368bb74d1343e52dd3bb8adffabca2926650f365784215785",
+    "evaluator_sha256": "e9dc3c61072595ab56321d348bddd0322b1c288098be4407fa0d04a5f287d325",
+    "final_play_sha256": "bf3bb1a3e483b5a5acd3631ea55081cec26eac86fe600b288485898fd835be60"
+  },
+  "diagnostic_only": true,
+  "affects_selection": false,
+  "interpretation": "Average all fixed training seeds within each card and position. Nominal 95% intervals, no multiplicity adjustment. Positions include the cost of blinds.",
+  "seats": {
+    "BTN": {
+      "after120": {
+        "mean": -86.78366666666668,
+        "ci95_half_width": 74.98295680488967,
+        "lower": -161.76662347155633,
+        "upper": -11.800709861777008
+      },
+      "final_play": {
+        "mean": -124.81466666666667,
+        "ci95_half_width": 102.48460614732474,
+        "lower": -227.29927281399142,
+        "upper": -22.330060519341927
+      },
+      "final_play_minus_after120": {
+        "mean": -38.031,
+        "ci95_half_width": 89.36003874915716,
+        "lower": -127.39103874915716,
+        "upper": 51.32903874915716
+      }
+    },
+    "SB": {
+      "after120": {
+        "mean": -57.018499999999996,
+        "ci95_half_width": 68.04639578752294,
+        "lower": -125.06489578752294,
+        "upper": 11.027895787522944
+      },
+      "final_play": {
+        "mean": 35.40583333333334,
+        "ci95_half_width": 84.33574985645745,
+        "lower": -48.92991652312411,
+        "upper": 119.74158318979079
+      },
+      "final_play_minus_after120": {
+        "mean": 92.42433333333334,
+        "ci95_half_width": 67.5162189853329,
+        "lower": 24.90811434800044,
+        "upper": 159.94055231866622
+      }
+    },
+    "BB": {
+      "after120": {
+        "mean": -160.34916666666666,
+        "ci95_half_width": 73.69514422790257,
+        "lower": -234.04431089456924,
+        "upper": -86.65402243876409
+      },
+      "final_play": {
+        "mean": -131.1425,
+        "ci95_half_width": 97.69252516606086,
+        "lower": -228.83502516606086,
+        "upper": -33.44997483393915
+      },
+      "final_play_minus_after120": {
+        "mean": 29.206666666666663,
+        "ci95_half_width": 77.0384762314142,
+        "lower": -47.83180956474753,
+        "upper": 106.24514289808086
+      }
+    },
+    "UTG": {
+      "after120": {
+        "mean": -1.037000000000001,
+        "ci95_half_width": 66.07342039969907,
+        "lower": -67.11042039969908,
+        "upper": 65.03642039969907
+      },
+      "final_play": {
+        "mean": -37.535333333333334,
+        "ci95_half_width": 77.8850073186907,
+        "lower": -115.42034065202404,
+        "upper": 40.34967398535736
+      },
+      "final_play_minus_after120": {
+        "mean": -36.498333333333335,
+        "ci95_half_width": 66.31330821406205,
+        "lower": -102.81164154739538,
+        "upper": 29.814974880728712
+      }
+    },
+    "HJ": {
+      "after120": {
+        "mean": -49.37766666666667,
+        "ci95_half_width": 60.45323783451801,
+        "lower": -109.83090450118468,
+        "upper": 11.075571167851344
+      },
+      "final_play": {
+        "mean": -20.8135,
+        "ci95_half_width": 81.59457424978356,
+        "lower": -102.40807424978357,
+        "upper": 60.78107424978356
+      },
+      "final_play_minus_after120": {
+        "mean": 28.56416666666667,
+        "ci95_half_width": 66.86477423293726,
+        "lower": -38.3006075662706,
+        "upper": 95.42894089960393
+      }
+    },
+    "CO": {
+      "after120": {
+        "mean": -1.042166666666669,
+        "ci95_half_width": 65.46798761408182,
+        "lower": -66.5101542807485,
+        "upper": 64.42582094741515
+      },
+      "final_play": {
+        "mean": 0.237666666666663,
+        "ci95_half_width": 76.77649808820414,
+        "lower": -76.53883142153747,
+        "upper": 77.0141647548708
+      },
+      "final_play_minus_after120": {
+        "mean": 1.279833333333332,
+        "ci95_half_width": 66.28893931871735,
+        "lower": -65.00910598538402,
+        "upper": 67.56877265205068
+      }
+    }
+  },
+  "seats_combined": {
+    "after120": {
+      "mean": -59.268027777777775,
+      "ci95_half_width": 23.171357069386364,
+      "lower": -82.43938484716413,
+      "upper": -36.096670708391414
+    },
+    "final_play": {
+      "mean": -46.44375,
+      "ci95_half_width": 28.67624988005424,
+      "lower": -75.11999988005424,
+      "upper": -17.767500119945762
+    },
+    "final_play_minus_after120": {
+      "mean": 12.824277777777777,
+      "ci95_half_width": 29.483679676388157,
+      "lower": -16.65940189861038,
+      "upper": 42.30795745416593
+    }
+  }
+}

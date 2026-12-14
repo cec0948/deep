@@ -1,0 +1,37 @@
+{
+  "registered_utc": "2026-12-14T00:27:42.241125+00:00",
+  "historical_design_sha256": "63b14fb444152e46f116632ae96a6f4c4a9046fef5c7060442b9c9d86d7da4a5",
+  "response_design_sha256": "47a85fa394d5a756108178501dd8e5be48edca82878578707d4702d2b4d46996",
+  "evaluator_sha256": "f9af8e7a520bed4fc45e4c4a002bf6eb710a7290a095908bd57d475fd2a07e0d",
+  "runtime_sha256": "5cabc81bc7ea2b43bec29e709031552917f228328816d46c5591338452bf2f54",
+  "field": "public-fullhouse",
+  "first_card": 2300000000,
+  "original_card_blocks": 6000,
+  "seats": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "training_seeds": [
+    342,
+    343,
+    344
+  ],
+  "button": 0,
+  "policies": [
+    "after120-342",
+    "after120-343",
+    "after120-344",
+    "dec01-342",
+    "dec01-343",
+    "dec01-344"
+  ],
+  "units": "BB/100",
+  "primary": "December 1 selected policy minus trained 120. Use every seed and all six seats.",
+  "extension": "Repeat on the same cards for the eventual December 14 play route, even if unfavorable.",
+  "scope": "Separate confirmation following the first benchmark. No pooling, candidate selection or adoption.",
+  "intervals": "Nominal 95% paired intervals over original card blocks, averaging all seats and seeds within each card. Fixed per-seed results are descriptive diagnostics only."
+}

@@ -1,0 +1,45 @@
+{
+  "verified_utc": "2026-12-14T00:38:39.724042+00:00",
+  "kind": "derived-policy-probe",
+  "checkpoint_mode": "heads-up-river-response-v1",
+  "bytes": 70790,
+  "sha256": "ea5559019237748de6b8abd299d0c420bbf4a8ff10cf3d8f70491822fc86918f",
+  "restored_all_three_seeds": true,
+  "backup_files": 1,
+  "format": "single-archive-v1",
+  "restoration_verified": true,
+  "external_backup": true,
+  "verified_remote_size": true,
+  "verified_owner_only": true,
+  "local_recombination_verified": false,
+  "remote_checksum_available": true,
+  "remote_sha256_verified": true,
+  "archive_includes_final_evaluation_summary": true,
+  "private_index_readback_verified": true,
+  "active_managed_bytes": 2130361461,
+  "within_2gib_target": true,
+  "retained_bytes": 2061309659,
+  "policy_candidate_remote_files": 5,
+  "remote_deletions_performed": 0,
+  "parent_iteration": 480,
+  "archive_includes_raw_hands": false,
+  "selected": "candidate",
+  "selected_backend": "river-response",
+  "decision_restoration": {
+    "342": {
+      "real_river_decisions": 16,
+      "changed_call_probabilities": 8,
+      "cli_routes": 2
+    },
+    "343": {
+      "real_river_decisions": 16,
+      "changed_call_probabilities": 5,
+      "cli_routes": 2
+    },
+    "344": {
+      "real_river_decisions": 16,
+      "changed_call_probabilities": 7,
+      "cli_routes": 2
+    }
+  }
+}

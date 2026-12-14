@@ -1,0 +1,48 @@
+{
+  "design_sha256": "f8f365e301bb980c726216a7574a4fd7b5603d012ad29165e4940d1d1e5edba0",
+  "field": "public-fullhouse",
+  "backend": "river-response",
+  "units": "BB/100",
+  "original_card_blocks": 6000,
+  "measured_policy_hands": 108000,
+  "play_ready_sha256": "6649fd57da0ffe554556bf260c083703acab01f0f58d6e32d0f93a8a4027f2c9",
+  "policy_sha256": {
+    "342": "c990f478a86fe23a4abc63af2b908c747ac94450a13d6257d915c6f1b9189047",
+    "343": "4906b501c9d20c88288ff2d01a7cf22f47d2f3c3ecdfa56c41c31d7b96f97f27",
+    "344": "6eb7a08dc6ad541dd01240f673bb5930e8deaaf7774bdd9e43d6c70521a63c52"
+  },
+  "absolute": {
+    "mean": -35.71763888888889,
+    "ci95_half_width": 16.65404568929396,
+    "lower": -52.37168457818285,
+    "upper": -19.063593199594933
+  },
+  "minus_after120": {
+    "mean": 1.4092592592592585,
+    "ci95_half_width": 16.486059359250067,
+    "lower": -15.076800099990809,
+    "upper": 17.895318618509325
+  },
+  "minus_dec01": {
+    "mean": 0.3529629629629632,
+    "ci95_half_width": 0.8442912329707466,
+    "lower": -0.4913282700077834,
+    "upper": 1.1972541959337097
+  },
+  "raw_receipts": [
+    {
+      "first_card": 2300000000,
+      "changed_hands": 65,
+      "decisions_recomputed": 1824,
+      "changes_sha256": "5d224ecce98536b380aaf63ce6b09f893e53a20c96b1595fb366318751d4472d"
+    },
+    {
+      "first_card": 2300003000,
+      "changed_hands": 77,
+      "decisions_recomputed": 1851,
+      "changes_sha256": "74ab4cf9c8fc8429128fc7a03c5647c3a958c6fa7e84fd65fdf9bb4a4be30ea9"
+    }
+  ],
+  "complete": true,
+  "completed_utc": "2026-12-14T00:38:33.845138+00:00"
+}

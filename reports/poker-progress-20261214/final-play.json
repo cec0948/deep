@@ -1,0 +1,153 @@
+{
+  "backend": "river-response",
+  "selected": "candidate",
+  "design_sha256": "4efcaf83f0ea547c18848ec27eacacde4cf2c446907da4b5dbc7e70d1a2561c4",
+  "original_card_blocks": 2000,
+  "measured_policy_hands": 72000,
+  "historical_summary_sha256": "386c44153157fdd368bb74d1343e52dd3bb8adffabca2926650f365784215785",
+  "policy_sha256": {
+    "342": "c990f478a86fe23a4abc63af2b908c747ac94450a13d6257d915c6f1b9189047",
+    "343": "4906b501c9d20c88288ff2d01a7cf22f47d2f3c3ecdfa56c41c31d7b96f97f27",
+    "344": "6eb7a08dc6ad541dd01240f673bb5930e8deaaf7774bdd9e43d6c70521a63c52"
+  },
+  "play_ready_sha256": "6649fd57da0ffe554556bf260c083703acab01f0f58d6e32d0f93a8a4027f2c9",
+  "units": "BB/100",
+  "raw_receipts": [
+    {
+      "first_deal": 2250000000,
+      "changed_hands": 31,
+      "decisions_recomputed": 1045,
+      "changes_sha256": "4ef802de1d68a62a8784dd9e6b7996de6c7890fe1157f3aabfaff8c0402c6e87"
+    },
+    {
+      "first_deal": 2250001000,
+      "changed_hands": 34,
+      "decisions_recomputed": 1044,
+      "changes_sha256": "be340cdfe502280e4da760ff6fb43b28a6bc51d3d9bfb57f734af13d0640a13a"
+    }
+  ],
+  "equal_field": {
+    "absolute": {
+      "mean": -7.7454583333333344,
+      "ci95_half_width": 21.197931812399535,
+      "lower": -28.94339014573287,
+      "upper": 13.4524734790662
+    },
+    "paired": {
+      "initial": {
+        "mean": 377.43483333333336,
+        "ci95_half_width": 52.67170242401956,
+        "lower": 324.7631309093138,
+        "upper": 430.1065357573529
+      },
+      "after1": {
+        "mean": 304.0558611111111,
+        "ci95_half_width": 48.526689074376,
+        "lower": 255.52917203673508,
+        "upper": 352.5825501854871
+      },
+      "after60": {
+        "mean": 53.46086111111111,
+        "ci95_half_width": 23.855955251696336,
+        "lower": 29.60490585941477,
+        "upper": 77.31681636280744
+      },
+      "after120": {
+        "mean": 14.181555555555555,
+        "ci95_half_width": 19.77435941808054,
+        "lower": -5.592803862524985,
+        "upper": 33.9559149736361
+      },
+      "selected": {
+        "mean": 1.4704305555555555,
+        "ci95_half_width": 0.6778179179347635,
+        "lower": 0.7926126376207919,
+        "upper": 2.148248473490319
+      }
+    }
+  },
+  "by_field": {
+    "public-fullhouse": {
+      "absolute": {
+        "mean": -46.44375,
+        "ci95_half_width": 28.67624988005424,
+        "lower": -75.11999988005424,
+        "upper": -17.767500119945762
+      },
+      "paired": {
+        "initial": {
+          "mean": 450.8980833333333,
+          "ci95_half_width": 75.30041525626314,
+          "lower": 375.5976680770702,
+          "upper": 526.1984985895965
+        },
+        "after1": {
+          "mean": 349.77275,
+          "ci95_half_width": 64.98924190685801,
+          "lower": 284.78350809314196,
+          "upper": 414.761991906858
+        },
+        "after60": {
+          "mean": 56.13536111111111,
+          "ci95_half_width": 34.9521735003559,
+          "lower": 21.183187610755212,
+          "upper": 91.087534611467
+        },
+        "after120": {
+          "mean": 12.824277777777775,
+          "ci95_half_width": 29.483679676388157,
+          "lower": -16.659401898610383,
+          "upper": 42.30795745416593
+        },
+        "selected": {
+          "mean": 2.0526666666666666,
+          "ci95_half_width": 1.1619075987256677,
+          "lower": 0.8907590679409989,
+          "upper": 3.2145742653923346
+        }
+      }
+    },
+    "solverlike": {
+      "absolute": {
+        "mean": 30.952833333333334,
+        "ci95_half_width": 26.337496885382215,
+        "lower": 4.615336447951119,
+        "upper": 57.29033021871555
+      },
+      "paired": {
+        "initial": {
+          "mean": 303.97158333333334,
+          "ci95_half_width": 58.42132232929542,
+          "lower": 245.5502610040379,
+          "upper": 362.3929056626288
+        },
+        "after1": {
+          "mean": 258.33897222222225,
+          "ci95_half_width": 50.89296323921188,
+          "lower": 207.44600898301036,
+          "upper": 309.23193546143415
+        },
+        "after60": {
+          "mean": 50.786361111111106,
+          "ci95_half_width": 28.490095450358464,
+          "lower": 22.296265660752642,
+          "upper": 79.27645656146957
+        },
+        "after120": {
+          "mean": 15.538833333333333,
+          "ci95_half_width": 23.50469739726202,
+          "lower": -7.965864063928688,
+          "upper": 39.04353073059535
+        },
+        "selected": {
+          "mean": 0.8881944444444443,
+          "ci95_half_width": 0.6708219570660969,
+          "lower": 0.21737248737834736,
+          "upper": 1.5590164015105412
+        }
+      }
+    }
+  },
+  "complete": true,
+  "completed_utc": "2026-12-14T00:37:55.092454+00:00"
+}

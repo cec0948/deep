@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "frozen_utc": "2026-12-14T00:30:39.021173+00:00",
+  "design_sha256": "47a85fa394d5a756108178501dd8e5be48edca82878578707d4702d2b4d46996",
+  "parent_model_sha256": "64ba6b98341806c72ce4f839e60ce1905fa5e2270dd3f6fea7d708bb73625f75",
+  "training_positions": 4704,
+  "reused_positions": 3840,
+  "fresh_training_positions": 864,
+  "validation_positions": 576,
+  "new_selfplay_iterations": 0,
+  "validation_winner": "uniform",
+  "candidates": {
+    "uniform": {
+      "validation_log_loss": 0.5048167054872469,
+      "optimizer": {
+        "optimizer": "L-BFGS-B",
+        "steps": 12,
+        "initial_residual_norm": 0.0,
+        "source_training_objective": 0.5093184561261193,
+        "fitted_training_objective": 0.5064493430131619,
+        "final_residual_norm": 0.18053980796790237,
+        "final_gradient_max_abs": 4.1649734194067894e-08
+      }
+    },
+    "sqrt_pot": {
+      "validation_log_loss": 0.506663732510939,
+      "optimizer": {
+        "optimizer": "L-BFGS-B",
+        "steps": 11,
+        "initial_residual_norm": 0.0,
+        "source_training_objective": 0.5012957849538491,
+        "fitted_training_objective": 0.49660842874832717,
+        "final_residual_norm": 0.1801090274882388,
+        "final_gradient_max_abs": 1.0844076559672969e-07
+      }
+    }
+  },
+  "parent_validation_log_loss": 0.5087767160401069,
+  "model_sha256": "6c63c75bfb86b2733718582562232a9c7f91206ac9f27bd93f6da3d743114411",
+  "policy_sha256": {
+    "342": "c990f478a86fe23a4abc63af2b908c747ac94450a13d6257d915c6f1b9189047",
+    "343": "4906b501c9d20c88288ff2d01a7cf22f47d2f3c3ecdfa56c41c31d7b96f97f27",
+    "344": "6eb7a08dc6ad541dd01240f673bb5930e8deaaf7774bdd9e43d6c70521a63c52"
+  },
+  "sources": {
+    "train_poker_river_response.py": "518adfcee73413776c6ff6ab2538cee76e3564a5cd712d89c8ad51e5dd2513c6",
+    "poker_river_response.py": "5cabc81bc7ea2b43bec29e709031552917f228328816d46c5591338452bf2f54"
+  },
+  "train_summary_sha256": "75ed6a1bbf1c74340c74b82415d60ca3b7f9166376ab82f1298b69be278f0c37"
+}

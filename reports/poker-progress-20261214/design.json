@@ -1,0 +1,104 @@
+{
+  "registered_utc": "2026-12-14T00:19:54.258341+00:00",
+  "first_deal": 2250000000,
+  "original_card_blocks": 2000,
+  "fields": [
+    "public-fullhouse",
+    "solverlike"
+  ],
+  "training_seeds": [
+    342,
+    343,
+    344
+  ],
+  "seats": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "button": 0,
+  "source_sha256": {
+    ".cache/noregrets/target/release/poker-bridge": "d2cf5885b92545b4ceda28d4dded0ec6e38ee0fe2fd5613c444787fa4a86b547",
+    "artifacts/compact-v4/20261112T025126577365Z/source/bot/features.py": "84bcbceeb95d853f74b860693abe8ca4d26ffe7578fd639633aa99e6f033def1",
+    "artifacts/compact-v4/20261112T032318825281Z/source/bot/features.py": "84bcbceeb95d853f74b860693abe8ca4d26ffe7578fd639633aa99e6f033def1",
+    ".cache/fullhouse-bot/data/deep_cfr_model.npz": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+    ".cache/fullhouse-bot/bots/adversarial/solver_like.py": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+    ".cache/fullhouse-bot/bot/features.py": "b43361365ed911f358b3588f0c487614029158bf1420c5ffec8260bd427475c8",
+    ".cache/fullhouse-bot/bot/deep_cfr_lookup.py": "9d288877f90d8c7962d7041e9cc2e6fb908009c8884a3d7863c4de1a5e9a4f20",
+    "artifacts/preflop-followup/480-v1/river-quarter-confirmation-20261201/selection.json": "b81eea21ab4afc80510dfb734767a38b92d815cc271c7e211aa80b54c35f0f16",
+    "scripts/benchmark_poker_progress.py": "beb7271089604fea8ea4fca06837ee5a3062435479bf25f111a0e369df5207dc",
+    "scripts/fullhouse_runtime.py": "6185db012943aaaf1957fe9ce8fa2b6549430fdf4cba206f18754a5abb1b492f",
+    "scripts/fullhouse_v4_runtime.py": "97c8008a201e45d700aa6e99460cd49ad392f42725d0e22a9c99a5cf35fe0e21",
+    "scripts/poker_solverlike_opponent.py": "3b6e09f11991266f60395162522fb0f451c667833ee023f9109a46095b9fa096",
+    "scripts/poker_reference_opponents.py": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f",
+    "scripts/evaluate_average_baseline.py": "3fb7a5e59db895a24febd63163aa637074f29104159757f2c30b12bfea5bd4dc",
+    "scripts/poker_river_value_step.py": "97a148f5fb339d4c8b164032ab21aa54286d745d7a943e6ba220f902f0ca6f64",
+    "scripts/poker_river_call_diverse.py": "83d8ebd65b3f722e007d29fd9fea5cc8e76c1f2aeab30cd7e0d6739b7f525d20",
+    "scripts/poker_river_dominance.py": "d7bef73bac270f657abffe9dbe9bf2621e08580b23f19c3082c0efc284150170",
+    "scripts/poker_river_call_learning.py": "5dd137ac7564064df8af9c45fd858656c0099e21bb492a98785173337f676b59",
+    "scripts/poker_flop_repair.py": "c946c25464ab47de52cccae5621118abda6ca7cf54188aa596d522dcdd728d38",
+    "scripts/poker_preflop_specialist.py": "2e82de0aea77b750dbad7f005154f3122f4d202939764087ff3524a771cd4ba5"
+  },
+  "model_sha256": {
+    "initial": "22fc4bb9e83a42878a5c9a7370e66b07353905904b47b192a3d38e80b0c85bf6",
+    "after1-342": "b1916cb075382fb4df275312d19e005ea5de170a4ea4747de6dd82a32a4f3ba9",
+    "after60-342": "35a9573902b4ec45e09b2449a4e5d508bacd91b498498a5e5453df8b8c642d7f",
+    "after120-342": "d8aa0eb8208c508340b7cb8fb3fd5b2b9282c7e7c14b7acc6285b611427ab8f8",
+    "selected-342": "4903c2bfd835351995be0d4536ef34dc038a384f878de1efea3d06e4017f9fef",
+    "after1-343": "c6434b56accc34f6dedc318cfec8eb54a69c04a1ba15ff41048c8bd2846dc4b3",
+    "after60-343": "ce23910c26680a58006a905614225f79b6d800b36f64fd6b48d4b16029e12cf9",
+    "after120-343": "dd8a495446085f7af66d1e86174b540c27f28e60df3e82a6d362662967ccfb9c",
+    "selected-343": "e95bfbe724c32a6be2a86c432e844c13633cc9c912ed999e08ec29beff6fa620",
+    "after1-344": "2d17f7c9fa37b2f4d1e883579181a84c63b5470b9a7d79e0017abdddfb677d3b",
+    "after60-344": "bdcd176cecdbbb482df9305ebc5601102c756e50ad06671332d722666fd9747d",
+    "after120-344": "883d0f31c07de6552fa0b46f83cca1cb1be3c0b65854b5ebfae3fc96c0fee7c3",
+    "selected-344": "caa3f36887799e044bbe1da4d9bc485188376de100f0e6419c754c9643dfd8d9"
+  },
+  "labels": [
+    "initial",
+    "after1",
+    "after60",
+    "after120",
+    "selected"
+  ],
+  "paired_differences": [
+    [
+      "after1",
+      "initial"
+    ],
+    [
+      "after60",
+      "after1"
+    ],
+    [
+      "after120",
+      "after60"
+    ],
+    [
+      "selected",
+      "initial"
+    ],
+    [
+      "selected",
+      "after1"
+    ],
+    [
+      "selected",
+      "after60"
+    ],
+    [
+      "selected",
+      "after120"
+    ]
+  ],
+  "bb_chips": 100,
+  "changes_deployment": false,
+  "unit": "One shared deal. Average seats, fixed seeds and, for the pooled result, fields within each deal.",
+  "initial": "All three pre-update policies are byte-identical. Play one copy per seat and field.",
+  "uncertainty": "Nominal two-sided 95% paired normal intervals over card blocks, conditional on fixed policies.",
+  "selected": "Deployed December 1 river-value-step, with all upstream play decisions.",
+  "after1": "policy_00002 is the policy after the first update, before the second update."
+}
