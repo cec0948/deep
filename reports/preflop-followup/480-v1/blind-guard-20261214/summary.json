@@ -1,0 +1,127 @@
+{
+  "complete": true,
+  "utc": "2026-12-14T04:58:22.398557+00:00",
+  "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+  "cells": [
+    {
+      "group": "public-fullhouse",
+      "seed": 342,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 72,
+      "scanned": 18432,
+      "history_deals": 6912,
+      "eligible": 2401,
+      "ledger_sha256": "5a802f2d299d1137c77c8b3ae00f23b433f8c90227df05502b6502e49eb158ad"
+    },
+    {
+      "group": "public-fullhouse",
+      "seed": 343,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 72,
+      "scanned": 18432,
+      "history_deals": 6912,
+      "eligible": 2291,
+      "ledger_sha256": "781be3484319fc9bb51f91828ae88c513379dd68494b52b0e405da4604b1d2d2"
+    },
+    {
+      "group": "public-fullhouse",
+      "seed": 344,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 72,
+      "scanned": 18432,
+      "history_deals": 6912,
+      "eligible": 2436,
+      "ledger_sha256": "888bd291a76ba27efa78532a9c2f05942487df21dd835231c51c0f9c41d18d94"
+    },
+    {
+      "group": "tight-value",
+      "seed": 342,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 108,
+      "scanned": 27648,
+      "history_deals": 10368,
+      "eligible": 13032,
+      "ledger_sha256": "680a26ca136728e603976682ed651eae2953bf992aa084aa22284d6f399c72f3"
+    },
+    {
+      "group": "tight-value",
+      "seed": 343,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 108,
+      "scanned": 27648,
+      "history_deals": 10368,
+      "eligible": 13104,
+      "ledger_sha256": "4e0ab7424b14043adaef0ab45d23ceca7c8ef39da1ce895df9f58abc7f62fc8c"
+    },
+    {
+      "group": "tight-value",
+      "seed": 344,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 108,
+      "scanned": 27648,
+      "history_deals": 10368,
+      "eligible": 13139,
+      "ledger_sha256": "4b861d4561cbd64e5fa4e81a0e45cddbc1cb66596d8491c98bcff986ad7d7cd8"
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 342,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 48,
+      "scanned": 12288,
+      "history_deals": 4608,
+      "eligible": 713,
+      "ledger_sha256": "d2132034d756942e34234f917fafde002d824a90e751ec633d4cc1db98687574"
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 343,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 48,
+      "scanned": 12288,
+      "history_deals": 4608,
+      "eligible": 696,
+      "ledger_sha256": "bb2e5ac24f98d64c023c3cbceafd91e6c580755e4b8451fe18c2e7ac8123328b"
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 344,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 48,
+      "scanned": 12288,
+      "history_deals": 4608,
+      "eligible": 702,
+      "ledger_sha256": "7d3b655226931f5f9fce51bfb96290674680c01c105539f413b09d9364f3ce67"
+    },
+    {
+      "group": "public-pressure",
+      "seed": 342,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 48,
+      "scanned": 12288,
+      "history_deals": 4608,
+      "eligible": 2948,
+      "ledger_sha256": "1dbe2750ba3e3225f23384d17c9918a5aa3be542aa31a9f9b554b3ba4e182d9b"
+    },
+    {
+      "group": "public-pressure",
+      "seed": 343,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 48,
+      "scanned": 12288,
+      "history_deals": 4608,
+      "eligible": 3008,
+      "ledger_sha256": "3ca86310c11a28b17a8f06e45c8cd94bd067799a79d26f517fc829451953024c"
+    },
+    {
+      "group": "public-pressure",
+      "seed": 344,
+      "design_sha256": "fff6d3a8bb4c12adbaca480dfe0c93282c0cee872899bd51f6bc1a0be0694ab0",
+      "blocks": 48,
+      "scanned": 12288,
+      "history_deals": 4608,
+      "eligible": 3033,
+      "ledger_sha256": "1512eb562a864c343c7b3b1f508e6abc3c9f89a7ad370226e3f6143ed233e7a3"
+    }
+  ]
+}

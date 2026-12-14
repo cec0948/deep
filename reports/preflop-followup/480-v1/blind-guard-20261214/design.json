@@ -1,0 +1,142 @@
+{
+  "registered_utc": "2026-12-14T04:55:05.665093+00:00",
+  "study": "blind-guard-20261214",
+  "seeds": [
+    342,
+    343,
+    344
+  ],
+  "source_design_sha256": "7dd5417110bc5946853440b4d4fd0ebf224bb23212bd7e968c05093529ae4299",
+  "source_selection_sha256": "d29c6f3e0624ff4d71a757b778e5f8966f02604b4f8931485425ae3e449b38ea",
+  "source_pooled_sha256": "26491af92499dfdd1219d647472e5837f40aa9051a6f9ac7e10e73e97afd8f69",
+  "collector_sha256": "c7374fd9696f248126cd0751d5dae55406fa9bc99bcc428676296f2d35804dac",
+  "scoring_rules_sha256": "516778affc0e38ef6ad438163ad63a0804014f7838af167ba2a9e966f2859378",
+  "source_parent_sha256": "ea5559019237748de6b8abd299d0c420bbf4a8ff10cf3d8f70491822fc86918f",
+  "parent_policies": {
+    "342": "c990f478a86fe23a4abc63af2b908c747ac94450a13d6257d915c6f1b9189047",
+    "343": "4906b501c9d20c88288ff2d01a7cf22f47d2f3c3ecdfa56c41c31d7b96f97f27",
+    "344": "6eb7a08dc6ad541dd01240f673bb5930e8deaaf7774bdd9e43d6c70521a63c52"
+  },
+  "adoption": {
+    "primary": [
+      "public-fullhouse",
+      "tight-value"
+    ],
+    "mixed": [
+      "public-solverlike",
+      "public-pressure"
+    ],
+    "primary_lower_95_bb_per_decision_above": 0,
+    "primary_dealt_bb_per_100_above": 0,
+    "mixed_dealt_bb_per_100_at_least": 0,
+    "four_field_dealt_bb_per_100_above": 0
+  },
+  "positive_validation": true,
+  "validation_mean": 0.42366823106871637,
+  "validation_by_cell": {
+    "self/342": 0.0,
+    "self/343": 0.0,
+    "self/344": 0.0,
+    "self-pressure/342": 1.2572690475967347,
+    "self-pressure/343": 1.1585196241137026,
+    "self-pressure/344": 1.2689551212267245,
+    "tight-self/342": 0.15133012473109847,
+    "tight-self/343": 0.033725002126642686,
+    "tight-self/344": 0.35594523823032304,
+    "tight-pressure/342": 0.2687671348221153,
+    "tight-pressure/343": -0.05925252154331599,
+    "tight-pressure/344": 0.6487600015205711
+  },
+  "policy_sha256": {
+    "342": "d005642f4d66804ce8488053d8334ba77301233d2f25317b936c988a37c69125",
+    "343": "b4e07371a43edc3173afbf172472643652fb0b0809ebfd9491823665ba4c9cca",
+    "344": "fe2a02ed5881513a30cad3ee7747c9dce9d6cfe122bcb1c0dc01c1afe0f61f41"
+  },
+  "model_sha256": "f978c174a81e0a04a628b7116c9c91d543fce804030b4678fe9556a2d89545a4",
+  "hypothesis": "History controls activation only. Fixed pooled coefficients from the prior training split.",
+  "new_fit_steps": 0,
+  "new_selfplay_iterations": 0,
+  "blocks": {
+    "public-fullhouse": 72,
+    "tight-value": 108,
+    "public-solverlike": 48,
+    "public-pressure": 48
+  },
+  "ranges": {
+    "public-fullhouse": {
+      "342": [
+        2360000000,
+        2360025344
+      ],
+      "343": [
+        2360100000,
+        2360125344
+      ],
+      "344": [
+        2360200000,
+        2360225344
+      ]
+    },
+    "tight-value": {
+      "342": [
+        2360300000,
+        2360338016
+      ],
+      "343": [
+        2360400000,
+        2360438016
+      ],
+      "344": [
+        2360500000,
+        2360538016
+      ]
+    },
+    "public-solverlike": {
+      "342": [
+        2360600000,
+        2360616896
+      ],
+      "343": [
+        2360700000,
+        2360716896
+      ],
+      "344": [
+        2360800000,
+        2360816896
+      ]
+    },
+    "public-pressure": {
+      "342": [
+        2360900000,
+        2360916896
+      ],
+      "343": [
+        2361000000,
+        2361016896
+      ],
+      "344": [
+        2361100000,
+        2361116896
+      ]
+    }
+  },
+  "history_deals": 96,
+  "test_deals_per_block": 256,
+  "test_pairs": [
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      1,
+      5
+    ]
+  ],
+  "independent_unit": "Separate table block. History fixed before drawing 256 fresh BB deals.",
+  "denominator": "100/6 times mean change per original BB deal; other seats unchanged",
+  "protocol": "One independent panel. All five existing gates vs incumbent. No model selection on this panel."
+}

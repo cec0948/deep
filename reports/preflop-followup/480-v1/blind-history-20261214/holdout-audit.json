@@ -1,0 +1,142 @@
+{
+  "complete": true,
+  "utc": "2026-12-14T04:53:01.307751+00:00",
+  "design_sha256": "7dd5417110bc5946853440b4d4fd0ebf224bb23212bd7e968c05093529ae4299",
+  "summary_sha256": "2966c50dc978707b923bec8853e0a3f1a392c5625af4bf4dd988c3074eed6943",
+  "auditor_sha256": "dd948e8d782aadf199fe64db02fb04911141b79cf4d170a5018a301c540dfb59",
+  "cells": [
+    {
+      "group": "public-fullhouse",
+      "seed": 342,
+      "ledger_sha256": "91348659df401ae331b8468ed9c356bd41a881d8ac76d46ac400df51345c15b2",
+      "replayed_deals": 2356,
+      "verified_terminals": 7068,
+      "history_blocks_counted": 72,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 144,
+      "coverage_sample": 288
+    },
+    {
+      "group": "public-fullhouse",
+      "seed": 343,
+      "ledger_sha256": "04dbd50b752ac5b4e71b5e2403d10266bf64e9994a1c469d7cd6c683360abc6f",
+      "replayed_deals": 2354,
+      "verified_terminals": 7062,
+      "history_blocks_counted": 72,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 144,
+      "coverage_sample": 288
+    },
+    {
+      "group": "public-fullhouse",
+      "seed": 344,
+      "ledger_sha256": "4b839bcfbdbf5f32afa7754c2b83ccb3019a1f0ee6e7a1dec8fc6dd16a8334ef",
+      "replayed_deals": 2405,
+      "verified_terminals": 7215,
+      "history_blocks_counted": 72,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 144,
+      "coverage_sample": 288
+    },
+    {
+      "group": "tight-value",
+      "seed": 342,
+      "ledger_sha256": "603105d06f4e00681335433ae45e7075025cc90b701dd0a2894545be32709a90",
+      "replayed_deals": 4396,
+      "verified_terminals": 13188,
+      "history_blocks_counted": 36,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 72,
+      "coverage_sample": 144
+    },
+    {
+      "group": "tight-value",
+      "seed": 343,
+      "ledger_sha256": "4956891f84e9c5dbb94dde7c9156b7e977ab30e384327f563048e6768d9f8254",
+      "replayed_deals": 4337,
+      "verified_terminals": 13011,
+      "history_blocks_counted": 36,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 72,
+      "coverage_sample": 144
+    },
+    {
+      "group": "tight-value",
+      "seed": 344,
+      "ledger_sha256": "fad7568fa53b6500d51b8c55895fbfcbcba9a4efa2c4da1af9582d8cf45dd3e1",
+      "replayed_deals": 4394,
+      "verified_terminals": 13182,
+      "history_blocks_counted": 36,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 72,
+      "coverage_sample": 144
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 342,
+      "ledger_sha256": "81a52f19714d480faf9144717b3ba87e7a20e85df3edbccce4661ab89c3b5b7f",
+      "replayed_deals": 720,
+      "verified_terminals": 2160,
+      "history_blocks_counted": 48,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 96,
+      "coverage_sample": 192
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 343,
+      "ledger_sha256": "eb1282b77dd900c506608ee65ebc8f7c36b766b2d7e60fc3515f15276dfa37bb",
+      "replayed_deals": 741,
+      "verified_terminals": 2223,
+      "history_blocks_counted": 48,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 96,
+      "coverage_sample": 192
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 344,
+      "ledger_sha256": "f51f998485acd5adb7be069b3f5734e939fe83844e440c51b7ee4655ecca9d2f",
+      "replayed_deals": 707,
+      "verified_terminals": 2121,
+      "history_blocks_counted": 48,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 96,
+      "coverage_sample": 192
+    },
+    {
+      "group": "public-pressure",
+      "seed": 342,
+      "ledger_sha256": "e70c490cb974d01b3d32c2bbb654ee8681aa72d3d7b7784c13cb3d3af541e228",
+      "replayed_deals": 3035,
+      "verified_terminals": 9105,
+      "history_blocks_counted": 48,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 96,
+      "coverage_sample": 192
+    },
+    {
+      "group": "public-pressure",
+      "seed": 343,
+      "ledger_sha256": "8956a8beb6f1974aa52cc200318b6b90902987d59b7531d7b8927bc56d7e4b48",
+      "replayed_deals": 3071,
+      "verified_terminals": 9213,
+      "history_blocks_counted": 48,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 96,
+      "coverage_sample": 192
+    },
+    {
+      "group": "public-pressure",
+      "seed": 344,
+      "ledger_sha256": "9df791831ef0fd397c1efe8a4b88bb6ecf8e30044175bc294e97daa99c214493",
+      "replayed_deals": 3003,
+      "verified_terminals": 9009,
+      "history_blocks_counted": 48,
+      "regenerated_histories": 192,
+      "checked_policy_deals": 96,
+      "coverage_sample": 192
+    }
+  ],
+  "verified_terminals": 94557
+}

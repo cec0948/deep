@@ -18,6 +18,7 @@ policy_servers = {'flop-repair':'serve_poker_flop_repair.py', 'street-progress':
                   'river-checked-bet':'poker_river_checked_bet.py',
                   'river-bet-restraint':'poker_river_bet_restraint.py',
                   'river-response':'poker_river_response.py',
+                  'blind-history':'poker_blind_history.py',
                   'blind-option':'poker_blind_option.py'}
 parser.add_argument('--backend',choices=['noregrets','fullhouse',*policy_servers],default='noregrets')
 parser.add_argument('--policy',type=Path,help='Private policy manifest for the selected trained policy')

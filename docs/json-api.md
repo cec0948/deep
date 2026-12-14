@@ -1,5 +1,7 @@
 # 자체 프로그램용 로컬 JSON 연결
 
+2026-12-14 연구용 백엔드 `blind-history`에 과거 공개 행동을 받는 선택 입력을 추가했다. [상대 기록 예제와 실행 명령](poker-blind-history-20261214.md)을 참고한다. 선택된 `river-response` 백엔드에는 기존 요청을 그대로 보낸다.
+
 2026-11-06 추가: `python scripts/run_poker.py --backend fullhouse`로 동일 요청 형식의 신경망 backend도 사용할 수 있다. `backend=fullhouse`, `model_type=advantage`, `model_iterations=null`, `policy_source=neural_policy`를 반환한다. 새 구현·검증 결과와 제약은 `docs/sol-implementation-results.md`를 참고한다. 아래는 기존 NoRegrets backend 설명이다.
 
 2026-11-06: 기존 NoRegrets 소스를 재사용하는 얇은 JSONL 프로세스를 구현했다.

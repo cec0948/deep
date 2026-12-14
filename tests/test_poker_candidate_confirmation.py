@@ -90,6 +90,10 @@ def test_orphaned_cell_card_ranges_are_checked_even_without_a_config(tmp_path):
 def test_actual_selected_policies_are_copied_without_touching_parents(tmp_path,monkeypatch):
     monkeypatch.setattr(study,'FOLDER',tmp_path)
     monkeypatch.setattr(study,'live_poker_jobs',lambda:[])
+    # This test simulates the first confirmation. Its real panel may already
+    # exist on the machine. Keep the range scan real but isolate its inputs.
+    scan=study.prior_card_ranges
+    monkeypatch.setattr(study,'prior_card_ranges',lambda output:scan(output,[tmp_path]))
     registries=[ROOT/'artifacts'/name/'current.json' for name in
         ['controlled-refit','bounded-continuation','rich-selfplay']]
     before={str(p):p.read_bytes() for p in registries}
@@ -101,6 +105,9 @@ def test_actual_selected_policies_are_copied_without_touching_parents(tmp_path,m
     assert len(list((folder/'policies').glob('*.npz')))==12
     assert all(p.read_bytes()==before[str(p)] for p in registries)
     study.verify_files(plan['frozen_files'])
+    # A second directory must still be refused once that panel is present.
+    with pytest.raises(ValueError,match='overlap'):
+        study.prepare(tmp_path/'20261116T052000000003Z',ROOT/'configs/poker-candidate-confirmation-20261116.json')
     target=Path(plan['policies'][study.CANDIDATE]['342']['path'])
     target.write_bytes(target.read_bytes()+b'changed')
     with pytest.raises(ValueError,match='changed'):study.verify_files(plan['frozen_files'])

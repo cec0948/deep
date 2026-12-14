@@ -9,6 +9,7 @@
 - [추가 후보와 상용 모델 제공 경로](docs/engine-candidates.md)
 - [NoRegrets 로컬 학습·실행 검증](docs/noregrets-assessment.md)
 - [내 프로그램용 JSON API와 예제](docs/json-api.md)
+- [상대 기록을 활용한 빅블라인드 학습과 후속 검증](docs/poker-blind-history-20261214.md)
 - [빅블라인드 학습과 플롭 첫 결정 진단](docs/poker-blind-option-20261214.md)
 - [포커 학습 계획, 초기부터 현재까지의 성적과 최신 모델 실행 방법](docs/poker-learning-plan-20261214.md)
 - [12월 8일 리버 베팅 후보의 학습 결과](docs/poker-river-checked-bet-20261208.md)

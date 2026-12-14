@@ -1,0 +1,146 @@
+{
+  "complete": true,
+  "utc": "2026-12-14T04:53:26.382056+00:00",
+  "selection_sha256": "d29c6f3e0624ff4d71a757b778e5f8966f02604b4f8931485425ae3e449b38ea",
+  "diagnostic_sha256": "69e3e23d1fb9f48919ea4f2f11599851171e3105edaef85412b4f90bc265c910",
+  "model_sha256": "e1f8799ddbf36731a759797c221bb8ce8cfb72d993efbc814988119e14bbb3b0",
+  "use": "Diagnostic only, same test blocks, no refit or reselection",
+  "windows": {
+    "36": {
+      "overall": {
+        "changed": 0,
+        "bb_per_100": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "by_field": {
+        "public-fullhouse": {
+          "changed": 0,
+          "bb_per_100": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "tight-value": {
+          "changed": 0,
+          "bb_per_100": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "public-solverlike": {
+          "changed": 0,
+          "bb_per_100": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "public-pressure": {
+          "changed": 0,
+          "bb_per_100": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      }
+    },
+    "48": {
+      "overall": {
+        "changed": 13790,
+        "bb_per_100": 1.2259980765951637,
+        "lower": 0.7973613476476096,
+        "upper": 1.6546348055427178
+      },
+      "by_field": {
+        "public-fullhouse": {
+          "changed": 15,
+          "bb_per_100": 0.003848303053528257,
+          "lower": -0.0029350469524012783,
+          "upper": 0.010631653059457792
+        },
+        "tight-value": {
+          "changed": 7156,
+          "bb_per_100": 0.16691609116501285,
+          "lower": -0.5226262031561977,
+          "upper": 0.8564583854862233
+        },
+        "public-solverlike": {
+          "changed": 0,
+          "bb_per_100": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "public-pressure": {
+          "changed": 6619,
+          "bb_per_100": 4.733227912162113,
+          "lower": 3.1634647016903292,
+          "upper": 6.302991122633897
+        }
+      }
+    },
+    "72": {
+      "overall": {
+        "changed": 16055,
+        "bb_per_100": 1.2508826712844794,
+        "lower": 0.8175700251482612,
+        "upper": 1.6841953174206976
+      },
+      "by_field": {
+        "public-fullhouse": {
+          "changed": 6,
+          "bb_per_100": -0.010708457656831616,
+          "lower": -0.031697034664221586,
+          "upper": 0.010280119350558356
+        },
+        "tight-value": {
+          "changed": 9415,
+          "bb_per_100": 0.4817134057291545,
+          "lower": -0.2700983670415796,
+          "upper": 1.2335251784998886
+        },
+        "public-solverlike": {
+          "changed": 0,
+          "bb_per_100": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "public-pressure": {
+          "changed": 6634,
+          "bb_per_100": 4.532525737065595,
+          "lower": 2.9709572541665343,
+          "upper": 6.0940942199646555
+        }
+      }
+    },
+    "96": {
+      "overall": {
+        "changed": 16889,
+        "bb_per_100": 1.2176409591495823,
+        "lower": 0.7820318120652374,
+        "upper": 1.653250106233927
+      },
+      "by_field": {
+        "public-fullhouse": {
+          "changed": 0,
+          "bb_per_100": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "tight-value": {
+          "changed": 10252,
+          "bb_per_100": 0.36022194896610576,
+          "lower": -0.4025057015636592,
+          "upper": 1.1229495994958707
+        },
+        "public-solverlike": {
+          "changed": 6,
+          "bb_per_100": 0.00048698375003818566,
+          "lower": -0.00046750440003665825,
+          "upper": 0.0014414719001130296
+        },
+        "public-pressure": {
+          "changed": 6631,
+          "bb_per_100": 4.509854903882185,
+          "lower": 2.943224480187265,
+          "upper": 6.076485327577105
+        }
+      }
+    }
+  }
+}
