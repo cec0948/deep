@@ -1,0 +1,65 @@
+{
+  "complete": true,
+  "frozen_utc": "2026-12-14T00:49:57.589449+00:00",
+  "design_sha256": "de645b03168be25175a32b08c595d83724d2e643346fa312fdec5c10d4461948",
+  "train_sha256": "94d0646466d57dc9eff1a58256d668709e1f72700fda05168547324488818cf4",
+  "source_sha256": {
+    "train_poker_blind_option.py": "3277f60600e22bc748103e12d3c0bfcbc69f637088a89725177c4c771c28229f",
+    "poker_blind_option.py": "f71364d03215868a95b917cac9e1ebe455f51e9c2c76a6b663b21a6f914d2d8e"
+  },
+  "training_positions": 9450,
+  "validation_positions": 3161,
+  "new_selfplay_iterations": 0,
+  "candidates": {
+    "linear": {
+      "mean_bb_per_decision": 0.23792206133018443,
+      "by_cell": {
+        "self/342": 0.9808317573004858,
+        "self/343": 0.4170390594996729,
+        "self/344": 1.026232743076628,
+        "self-tight/342": -0.3645836304117176,
+        "self-tight/343": 0.0626223070118499,
+        "self-tight/344": -0.15264042170469524,
+        "self-pressure/342": 0.10611442932289411,
+        "self-pressure/343": 0.05080597037663678,
+        "self-pressure/344": 0.014876337499905187
+      },
+      "check_relative_intercepts": [
+        -3.7434309619438877,
+        -3.6801197830772274
+      ],
+      "normal_equation_error": 8.881784197001252e-16
+    },
+    "interactions": {
+      "mean_bb_per_decision": 0.280969148618049,
+      "by_cell": {
+        "self/342": 0.5407876334178867,
+        "self/343": 0.32280954367036174,
+        "self/344": 0.8593127389048687,
+        "self-tight/342": 0.014778634937673903,
+        "self-tight/343": 0.21328099206633575,
+        "self-tight/344": 0.36358205259104687,
+        "self-pressure/342": -0.07011745013339488,
+        "self-pressure/343": 0.10798411853147401,
+        "self-pressure/344": 0.176304073576188
+      },
+      "check_relative_intercepts": [
+        -3.7434309619438877,
+        -3.6801197830772274
+      ],
+      "normal_equation_error": 8.881784197001252e-16
+    }
+  },
+  "validation_winner": "interactions",
+  "positive_validation": true,
+  "coefficients_sha256": {
+    "linear": "e955ae0e2ba3fa2e7d84b8ca79b2793b3616bb3db090e5293a7fea91d540d07c",
+    "interactions": "89c1cb9160b62c3d09e9c341c32b11950c16c345086fff44a7b9d4b7e3f85524"
+  },
+  "model_sha256": "89c1cb9160b62c3d09e9c341c32b11950c16c345086fff44a7b9d4b7e3f85524",
+  "policy_sha256": {
+    "342": "1e8016dfca139ceb119dfeb40ba4e6f525d5d0323d0a0381101e25588eeed94e",
+    "343": "741e38e6abbfe1ec63d8f56665e8c86dd9acb6958c98c2cab007162a5f9eb931",
+    "344": "af4c5242a582c4556507995b4501b8d20dfda6eb8a283be6791173796aec65bf"
+  }
+}

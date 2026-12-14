@@ -1,0 +1,91 @@
+{
+  "complete": true,
+  "utc": "2026-12-14T00:51:15.761340+00:00",
+  "design_sha256": "de645b03168be25175a32b08c595d83724d2e643346fa312fdec5c10d4461948",
+  "summary_sha256": "94d0646466d57dc9eff1a58256d668709e1f72700fda05168547324488818cf4",
+  "auditor_sha256": "0260518352e42f56481fadb5f8bef1b67270965c1c19e51b8ad1828e6838bff6",
+  "cells": [
+    {
+      "group": "self",
+      "seed": 342,
+      "ledger_sha256": "04996c6b52f82e1801f43e6a76e5fafc016f87a62ffff3b637e342061542402c",
+      "replayed_deals": 1327,
+      "verified_terminals": 3981,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self",
+      "seed": 343,
+      "ledger_sha256": "b060ee3e83d2b8fe791c2d327313b2768cd16d5aa833b015c8fe1991d6ae3b4b",
+      "replayed_deals": 2097,
+      "verified_terminals": 6291,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self",
+      "seed": 344,
+      "ledger_sha256": "2c1a6f94bd2ccce6e69364638657003141dc833103500d1c25b206409ad3eddf",
+      "replayed_deals": 1415,
+      "verified_terminals": 4245,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self-tight",
+      "seed": 342,
+      "ledger_sha256": "683ecf6fe9ed0862146cde0d576e386095b884daa0bab6c1c6a7ae9020447fbc",
+      "replayed_deals": 1096,
+      "verified_terminals": 3288,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self-tight",
+      "seed": 343,
+      "ledger_sha256": "cf392f3517011663881ad8c9e74010e11e10c9560cfecc08d2b94397fb4c3a3a",
+      "replayed_deals": 1759,
+      "verified_terminals": 5277,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self-tight",
+      "seed": 344,
+      "ledger_sha256": "73cb46a1f84182151178c5ecbfc7236eb17073ac5f7da6ea9753bc2cbd5b6c6a",
+      "replayed_deals": 1056,
+      "verified_terminals": 3168,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self-pressure",
+      "seed": 342,
+      "ledger_sha256": "5b99901a6c73ddcd2dde21861545d00b258e4922d176ab410f0ac91e789519ef",
+      "replayed_deals": 1120,
+      "verified_terminals": 3360,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self-pressure",
+      "seed": 343,
+      "ledger_sha256": "3e9216c30e89697161bda3e1c7dc05af8ba9b09c30cd8ce0cd08ff46f753e690",
+      "replayed_deals": 1347,
+      "verified_terminals": 4041,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "self-pressure",
+      "seed": 344,
+      "ledger_sha256": "e855d1067b472984c84a01c08e2ca3371e03393be22fa196894712be8e88bcfe",
+      "replayed_deals": 1394,
+      "verified_terminals": 4182,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    }
+  ],
+  "verified_terminals": 37833
+}

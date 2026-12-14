@@ -1,0 +1,118 @@
+{
+  "complete": true,
+  "utc": "2026-12-14T00:54:41.504480+00:00",
+  "design_sha256": "de645b03168be25175a32b08c595d83724d2e643346fa312fdec5c10d4461948",
+  "summary_sha256": "173b6dd780dd0197146c66b9144c1fc78e8ccc01bd8f9f62b369d674ed0ee3ef",
+  "auditor_sha256": "0260518352e42f56481fadb5f8bef1b67270965c1c19e51b8ad1828e6838bff6",
+  "cells": [
+    {
+      "group": "public-fullhouse",
+      "seed": 342,
+      "ledger_sha256": "39af76160fe2b14bb42028f0cdcf9c44f435e175b168f0dc1d7a3fa86ed3095b",
+      "replayed_deals": 3038,
+      "verified_terminals": 9114,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-fullhouse",
+      "seed": 343,
+      "ledger_sha256": "98449022b3803c766021fe6d7b0547a6d8dba7aa85c71c1d28923f80882df0b7",
+      "replayed_deals": 3059,
+      "verified_terminals": 9177,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-fullhouse",
+      "seed": 344,
+      "ledger_sha256": "f43aa23bc7b031bba8faaa2557cd80ba32b41272a26edae117ba120e2d12bee4",
+      "replayed_deals": 3095,
+      "verified_terminals": 9285,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "tight-value",
+      "seed": 342,
+      "ledger_sha256": "ad95a1be65211444787f37678e9b61cbea2be04efdb7a5f16f5cbe3b03d776ed",
+      "replayed_deals": 1906,
+      "verified_terminals": 5718,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "tight-value",
+      "seed": 343,
+      "ledger_sha256": "70f96da8184c7f66ffd2dd266fcb85206c209cb1c9434e790779cffc0d88a07b",
+      "replayed_deals": 1910,
+      "verified_terminals": 5730,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "tight-value",
+      "seed": 344,
+      "ledger_sha256": "1ff03ceeeeb133eadc2cbb5619dbda8c5620d6c620cf1dbb331f783cce4b3793",
+      "replayed_deals": 1900,
+      "verified_terminals": 5700,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 342,
+      "ledger_sha256": "98bc511d98d9662b90d9c273167365c969cae05b24ec0f0d231e0e1fa0d28a4e",
+      "replayed_deals": 1269,
+      "verified_terminals": 3807,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 343,
+      "ledger_sha256": "8ac68fadac91ecf1251cd7623249c2c0ba0a6fd5acbb2b06d77c179d5cdebd78",
+      "replayed_deals": 1249,
+      "verified_terminals": 3747,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-solverlike",
+      "seed": 344,
+      "ledger_sha256": "30046ce6af663d6625f26f749931460dcdaae3a6ff38d591e636331d0804fe93",
+      "replayed_deals": 1237,
+      "verified_terminals": 3711,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-pressure",
+      "seed": 342,
+      "ledger_sha256": "1aa394744f9937f898458122336c013f9ab3728fe5656b7bda58c4e9fda783e9",
+      "replayed_deals": 4985,
+      "verified_terminals": 14955,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-pressure",
+      "seed": 343,
+      "ledger_sha256": "d6adf99197e01512dd6cb8df2ce487d2f78db98d068e3768dcd1cf526fb51c30",
+      "replayed_deals": 4944,
+      "verified_terminals": 14832,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    },
+    {
+      "group": "public-pressure",
+      "seed": 344,
+      "ledger_sha256": "059363bd4cdcece918791e176399e183f096c7aaa4095fef4bd844e5f0caa3df",
+      "replayed_deals": 4919,
+      "verified_terminals": 14757,
+      "checked_policy_deals": 48,
+      "coverage_sample": 128
+    }
+  ],
+  "verified_terminals": 100533
+}

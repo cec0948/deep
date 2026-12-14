@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "utc": "2026-12-14T00:54:59.557206+00:00",
+  "selection_sha256": "dce5939c259418c003e58dd248dd91e653ebc363c5f6721a5b7a116db1219954",
+  "evaluation_complete": true,
+  "selected": "parent",
+  "backend": "river-response",
+  "policy_sha256": {
+    "342": "c990f478a86fe23a4abc63af2b908c747ac94450a13d6257d915c6f1b9189047",
+    "343": "4906b501c9d20c88288ff2d01a7cf22f47d2f3c3ecdfa56c41c31d7b96f97f27",
+    "344": "6eb7a08dc6ad541dd01240f673bb5930e8deaaf7774bdd9e43d6c70521a63c52"
+  },
+  "verified_cli_routes": 6,
+  "verified_play_aliases": 3
+}

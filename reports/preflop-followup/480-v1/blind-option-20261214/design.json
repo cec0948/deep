@@ -1,0 +1,189 @@
+{
+  "study": "blind-option-20261214",
+  "registered_utc": "2026-12-14T00:48:00.432822+00:00",
+  "seeds": [
+    342,
+    343,
+    344
+  ],
+  "parent_backup_sha256": "ea5559019237748de6b8abd299d0c420bbf4a8ff10cf3d8f70491822fc86918f",
+  "parent_policies": {
+    "342": "c990f478a86fe23a4abc63af2b908c747ac94450a13d6257d915c6f1b9189047",
+    "343": "4906b501c9d20c88288ff2d01a7cf22f47d2f3c3ecdfa56c41c31d7b96f97f27",
+    "344": "6eb7a08dc6ad541dd01240f673bb5930e8deaaf7774bdd9e43d6c70521a63c52"
+  },
+  "sources": {
+    ".cache/noregrets/target/release/poker-bridge": "d2cf5885b92545b4ceda28d4dded0ec6e38ee0fe2fd5613c444787fa4a86b547",
+    ".cache/fullhouse-bot/data/deep_cfr_model.npz": "1102326b68da95564de147106612df71cb891b42f0726ba0212d3b9a5bcae295",
+    ".cache/fullhouse-bot/bots/adversarial/solver_like.py": "76ef638a9a7e9762316ba34d54eca435bd37086afd9bb30433423346282a5240",
+    ".cache/fullhouse-bot/bot/features.py": "b43361365ed911f358b3588f0c487614029158bf1420c5ffec8260bd427475c8",
+    ".cache/fullhouse-bot/bot/deep_cfr_lookup.py": "9d288877f90d8c7962d7041e9cc2e6fb908009c8884a3d7863c4de1a5e9a4f20",
+    "artifacts/preflop-followup/480-v1/river-response-20261214/play-ready.json": "6649fd57da0ffe554556bf260c083703acab01f0f58d6e32d0f93a8a4027f2c9",
+    "artifacts/preflop-followup/480-v1/river-response-20261214/backup-verification.json": "11e54342052f6ee74843bc87cba0c05e9b1d31ba60929116a95e6f1468969620",
+    "scripts/collect_poker_blind_option.py": "220159e44befcdb20f517efc3abef003c11299ce2c45e5dfa28d23255febc50c",
+    "scripts/poker_river_response.py": "5cabc81bc7ea2b43bec29e709031552917f228328816d46c5591338452bf2f54",
+    "scripts/poker_river_runtime.py": "0b5b48b3b285598f2f9acd26a621f17643673e5e8605a46e105c10ebe0877eb1",
+    "scripts/poker_river_value_step.py": "97a148f5fb339d4c8b164032ab21aa54286d745d7a943e6ba220f902f0ca6f64",
+    "scripts/poker_river_call_diverse.py": "83d8ebd65b3f722e007d29fd9fea5cc8e76c1f2aeab30cd7e0d6739b7f525d20",
+    "scripts/poker_river_call_learning.py": "5dd137ac7564064df8af9c45fd858656c0099e21bb492a98785173337f676b59",
+    "scripts/poker_river_dominance.py": "d7bef73bac270f657abffe9dbe9bf2621e08580b23f19c3082c0efc284150170",
+    "scripts/poker_flop_repair.py": "c946c25464ab47de52cccae5621118abda6ca7cf54188aa596d522dcdd728d38",
+    "scripts/poker_preflop_specialist.py": "2e82de0aea77b750dbad7f005154f3122f4d202939764087ff3524a771cd4ba5",
+    "scripts/evaluate_average_baseline.py": "3fb7a5e59db895a24febd63163aa637074f29104159757f2c30b12bfea5bd4dc",
+    "scripts/fullhouse_runtime.py": "6185db012943aaaf1957fe9ce8fa2b6549430fdf4cba206f18754a5abb1b492f",
+    "scripts/fullhouse_v4_runtime.py": "97c8008a201e45d700aa6e99460cd49ad392f42725d0e22a9c99a5cf35fe0e21",
+    "scripts/poker_reference_opponents.py": "b3a90569d56667366a93428f897b9d98df0585012794d442e027df010896350f",
+    "scripts/poker_solverlike_opponent.py": "3b6e09f11991266f60395162522fb0f451c667833ee023f9109a46095b9fa096"
+  },
+  "ranges": {
+    "train": {
+      "self": {
+        "342": [
+          2320000000,
+          2320012000
+        ],
+        "343": [
+          2320100000,
+          2320112000
+        ],
+        "344": [
+          2320200000,
+          2320212000
+        ]
+      },
+      "self-tight": {
+        "342": [
+          2320300000,
+          2320306000
+        ],
+        "343": [
+          2320400000,
+          2320406000
+        ],
+        "344": [
+          2320500000,
+          2320506000
+        ]
+      },
+      "self-pressure": {
+        "342": [
+          2320600000,
+          2320610000
+        ],
+        "343": [
+          2320700000,
+          2320710000
+        ],
+        "344": [
+          2320800000,
+          2320810000
+        ]
+      }
+    },
+    "holdout": {
+      "public-fullhouse": {
+        "342": [
+          2320900000,
+          2320924000
+        ],
+        "343": [
+          2321000000,
+          2321024000
+        ],
+        "344": [
+          2321100000,
+          2321124000
+        ]
+      },
+      "tight-value": {
+        "342": [
+          2321200000,
+          2321204000
+        ],
+        "343": [
+          2321300000,
+          2321304000
+        ],
+        "344": [
+          2321400000,
+          2321404000
+        ]
+      },
+      "public-solverlike": {
+        "342": [
+          2321500000,
+          2321515000
+        ],
+        "343": [
+          2321600000,
+          2321615000
+        ],
+        "344": [
+          2321700000,
+          2321715000
+        ]
+      },
+      "public-pressure": {
+        "342": [
+          2321800000,
+          2321818000
+        ],
+        "343": [
+          2321900000,
+          2321918000
+        ],
+        "344": [
+          2322000000,
+          2322018000
+        ]
+      }
+    }
+  },
+  "button": 0,
+  "hero": 2,
+  "mixed_secondary_seats": [
+    0,
+    4
+  ],
+  "actions": [
+    "check",
+    "half_pot_raise",
+    "pot_raise"
+  ],
+  "all_in_mass_unchanged": true,
+  "fit": {
+    "training_fraction": 0.75,
+    "targets": "final BB minus same-deal check BB, no clipping",
+    "candidates": [
+      "linear",
+      "interactions"
+    ],
+    "l2": [
+      0.025,
+      0.05
+    ],
+    "max_move": 0.35,
+    "min_margin_bb": 0.15,
+    "full_margin_bb": 1.5,
+    "field_seed_weight": "equal",
+    "selection": "higher validation BB per eligible decision, first on ties",
+    "require_positive_validation": true
+  },
+  "adoption": {
+    "primary": [
+      "public-fullhouse",
+      "tight-value"
+    ],
+    "mixed": [
+      "public-solverlike",
+      "public-pressure"
+    ],
+    "primary_lower_95_bb_per_decision_above": 0,
+    "primary_dealt_bb_per_100_above": 0,
+    "mixed_dealt_bb_per_100_at_least": 0,
+    "four_field_dealt_bb_per_100_above": 0
+  },
+  "denominator": "per 100 all-seat hands = sum of paired BB changes / original BB deals * 100 / 6",
+  "independent_unit": "original deal, disjoint across fields and fixed seeds",
+  "solverlike_only": "No limps facing the big blind, so no eligible decision"
+}

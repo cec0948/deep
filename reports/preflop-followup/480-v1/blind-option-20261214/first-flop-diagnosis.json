@@ -1,0 +1,59 @@
+{
+  "complete": true,
+  "utc": "2026-12-14T00:56:07.050073+00:00",
+  "original_selection_sha256": "dce5939c259418c003e58dd248dd91e653ebc363c5f6721a5b7a116db1219954",
+  "evaluator_sha256": "106315e992f94e22c20f0fc31f5c026a75a9bed786568ae4df8be55d2d5c9abf",
+  "descriptive_only": true,
+  "affects_selection": false,
+  "field": "public-fullhouse",
+  "receipts": [
+    {
+      "seed": 342,
+      "deals": 24000,
+      "limped": 3038,
+      "reached_flop": 2509,
+      "ledger_sha256": "db952a46083d7ff3e3cef34f209ee0e0836df4ed8da6273475f481c3fbc47f64"
+    },
+    {
+      "seed": 343,
+      "deals": 24000,
+      "limped": 3059,
+      "reached_flop": 2709,
+      "ledger_sha256": "b9990194f084d36fd9803090ead6bc0491b73b6797031907aa7bda15d20fd8a6"
+    },
+    {
+      "seed": 344,
+      "deals": 24000,
+      "limped": 3095,
+      "reached_flop": 2441,
+      "ledger_sha256": "2d38471e1de08a654e967566c20ea4fce3288adcd37638a291c9a147dc0dba29"
+    }
+  ],
+  "comparison": "Force check when free or fold/call facing a bet at first BB flop action. Change only this action. Positive means reference outperformed incumbent. Nominal 95% intervals per reached action. Same deals as holdout, no tuning.",
+  "choices": {
+    "check": {
+      "reached": 7177,
+      "changed": 3339,
+      "mean_bb": 0.051810365331801896,
+      "lower": -0.4772238040425734,
+      "upper": 0.5808445347061773,
+      "observed_contribution_bb_per_100": 0.10438194444444449
+    },
+    "fold": {
+      "reached": 482,
+      "changed": 233,
+      "mean_bb": -0.9258548886549188,
+      "lower": -3.998882753513588,
+      "upper": 2.1471729762037506,
+      "observed_contribution_bb_per_100": -0.09577777777777778
+    },
+    "call": {
+      "reached": 482,
+      "changed": 354,
+      "mean_bb": -2.757668875713816,
+      "lower": -5.272050592724025,
+      "upper": -0.24328715870360673,
+      "observed_contribution_bb_per_100": -0.3176851851851852
+    }
+  }
+}
